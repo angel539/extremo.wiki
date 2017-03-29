@@ -1,3 +1,3 @@
-# An Extensible Assistant for Modelling and Meta-Modelling
+# Extremo
 
 Testing Paragraph 1
