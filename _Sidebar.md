@@ -1,0 +1,1 @@
+We invite you to visit too the project [XML IntellEdit (Intelligent XML Editing)](http://xmlintelledit.big.tuwien.ac.at/).
