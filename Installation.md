@@ -12,6 +12,10 @@ Extremo is bundled in an update site to facilitate its integration with the Ecli
 
 ![Installation1](http://angel539.github.io/extremo/update-site/images/1.png)
 
+Select the "list of features" and continue with the installation process until the end (label 3):
+
+![Installation2](http://angel539.github.io/extremo/update-site/images/2.png)
+
 
 
 
