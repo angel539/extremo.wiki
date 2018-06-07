@@ -1,0 +1,16 @@
+### Project Creation
+
+![User-Guide-1](http://angel539.github.io/extremo/images/user-guide/1.png)
+
+![User-Guide-2](http://angel539.github.io/extremo/images/user-guide/2.png)
+
+### Presentation of the views
+
+![User-Guide-3](http://angel539.github.io/extremo/images/user-guide/3.png)
+
+### Importing resources
+
+![User-Guide-4](http://angel539.github.io/extremo/images/user-guide/4.png)
+![User-Guide-5](http://angel539.github.io/extremo/images/user-guide/5.png)
+![User-Guide-6](http://angel539.github.io/extremo/images/user-guide/6.png)
+
