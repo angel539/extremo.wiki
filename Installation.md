@@ -1,8 +1,4 @@
-This page shows the different ways to install Extremo. Our plugin is bundled as a maven artifact available on maven central (TO-DO) and an Eclipse plugin available as an update site.
-
-## Maven Installation
-
-TO-DO
+This page shows the different ways to install Extremo. Our plugin is bundled as an Eclipse plugin available as an update site. In addition, a maven artifact is available on maven central in order to extend the tool with a new query or integration mechanism.
 
 ## Eclipse Update Site
 
@@ -16,6 +12,9 @@ Select the "list of features" and continue with the installation process until t
 
 ![Installation2](http://angel539.github.io/extremo/update-site/images/2.png)
 
+## Maven Installation
+
+In order to integrate Extremo in a maven-based application and use the latest artifact available on maven central add the following dependency in your pom file:
 
 
 
