@@ -4,13 +4,17 @@ Extremo is a project made by [MISO group](http://www.miso.es/) in collaboration 
 
 ## What are the features / functionalities of the system?
 
-1. **Integrates of several data sources stored in a variety of formats**: Extremo provides a mechanism to organize and classify resources in a common data model.
+1. **Integration of several data sources stored in a variety of formats**: Extremo provides a mechanism to organize and classify resources in a common data model.
 2. **Extensible query mechanism**: The engine provides needs to support the flexible exploration of the information gathered in the common data model by an extensible query mechanism.
 3. **Services**: Queries can make use of services. Services are functions for certain data types that can be used by a particular query in a given parameter.
 4. **Handling constraints**: Additionally, our data model includes a facility to store and interpret heterogeneous constraints.
 5. **Integration with modelling tools**: Extremo has an extension point to add an action / drop support contribution to the views in order to create new elements into a model under construction. 
 
+## More information:
 
+Ángel Mora Segura
+Email: Angel.MoraS@uam.es
+Twitter: [@angel_mora_s](https://twitter.com/angel_mora_s)
 
 
 
