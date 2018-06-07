@@ -1,1 +1,1 @@
-Extremo is a project made by MISO group (Universidad Autónoma de Madrid) and BIG group (Techniche Universität Wien) and licensed under the Eclipse Public License 2.0.
+Extremo is a project made by [MISO group (Universidad Autónoma de Madrid)](http://miso.es/) and [BIG group (Techniche Universität Wien)](https://www.big.tuwien.ac.at/) and licensed under the Eclipse Public License 2.0.
