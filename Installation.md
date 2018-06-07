@@ -6,7 +6,15 @@ TO-DO
 
 ## Eclipse Update Site
 
-TO-DO
+Extremo is bundled in an update site to facilitate its integration with the Eclipse IDE. To install Extremo go to "Help > Install new software" and add (label 1) the update site repository into the "Work with" text field with the following location (label 2):
+
+`http://angel539.github.io/extremo/update-site/`
+
+![Installation1](http://angel539.github.io/extremo/update-site/images/1.png)
+
+
+
+
 
 
 
