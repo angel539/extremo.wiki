@@ -1,1 +1,1 @@
-Extremo: Automated modelling assistance by integrating heterogeneous information sources.
+Extremo is a project made by MISO group (Universidad Autónoma de Madrid) and BIG group (Techniche Universität Wien) and licensed under the Eclipse Public License 2.0.
