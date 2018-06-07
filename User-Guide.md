@@ -14,4 +14,8 @@
 ![User-Guide-5](http://angel539.github.io/extremo/images/user-guide/5.png)
 ![User-Guide-6](http://angel539.github.io/extremo/images/user-guide/6.png)
 ![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/7.png)
+![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/8.png)
+![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/9.png)
+![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/10.png)
+![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/11.png)
 
