@@ -10,11 +10,11 @@ Extremo is a project made by [MISO group](http://www.miso.es/) in collaboration 
 4. **Handling constraints**: Additionally, our data model includes a facility to store and interpret heterogeneous constraints.
 5. **Integration with modelling tools**: Extremo has an extension point to add an action / drop support contribution to the views in order to create new elements into a model under construction. 
 
+***
+
 ## More information:
 
-Ángel Mora Segura
-Email: Angel.MoraS@uam.es
-Twitter: [@angel_mora_s](https://twitter.com/angel_mora_s)
+[Ángel Mora Segura](https://dblp.uni-trier.de/pers/hd/s/Segura:=Aacute=ngel_Mora) / Angel.MoraS@uam.es / Twitter: [@angel_mora_s](https://twitter.com/angel_mora_s)
 
 
 
