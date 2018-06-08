@@ -37,11 +37,15 @@ Finally, select the resource that acts as schema / descriptor. For example, in t
 Next figure shows the Eclipse IDE with the Extremo perspective open, which includes the imported resource collection in the repository view (label 1). The meta-model construction phase involved the use of some queries in order to explore the entities saved in the repository. We have provided a catalogue based on accepted quality criteria in conceptual modelling. To open the Query Wizard Dialog click on the ![Querying](http://angel539.github.io/extremo/images/queries.png) icon (label 2).
 
 ![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/7.png)
+
+![User-Guide-13](http://angel539.github.io/extremo/images/user-guide/13.png)
+![User-Guide-12](http://angel539.github.io/extremo/images/user-guide/12.png)
+
+
+
 ![User-Guide-8](http://angel539.github.io/extremo/images/user-guide/8.png)
 ![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
 ![User-Guide-10](http://angel539.github.io/extremo/images/user-guide/10.png)
 ![User-Guide-11](http://angel539.github.io/extremo/images/user-guide/11.png)
-![User-Guide-12](http://angel539.github.io/extremo/images/user-guide/12.png)
-![User-Guide-13](http://angel539.github.io/extremo/images/user-guide/13.png)
 ![User-Guide-14](http://angel539.github.io/extremo/images/user-guide/14.png)
 
