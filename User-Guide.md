@@ -1,6 +1,6 @@
 In this tutorial you will learn how to use the assistant in your modelling project. You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
 
-Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need an specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
+Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
 
 ### Creating a new Extremo project
 
@@ -20,9 +20,25 @@ The Extremo perspective shows the Project Navigator (label 1) along with the rep
 
 ### Importing resources
 
+Next, we show how to import new resources into the common data model. The Import Resource Wizard Dialog can be invoked by clicking in ![Importing Resources](http://angel539.github.io/extremo/images/package.gif). First, you must select the Extremo Project you are working with, next give a 'Name' and a 'Description' to the repository. Finally, select the local folder where the local resources are.
+
 ![User-Guide-4](http://angel539.github.io/extremo/images/user-guide/4.png)
+
+Next, select the list of resources to import. If in the case, of Ecore and XMI the schemas and the descriptions are in different files you can choose all of them here and in the next screen select which resource acts as descriptor.
+
 ![User-Guide-5](http://angel539.github.io/extremo/images/user-guide/5.png)
+
+Finally, select the resource that acts as descriptor. For example, in the case of Ecore / XMI, the Ecore file acts as descriptor of the rest of the files. The list of resources has an assistant associated by its extension. If the assistant has not been selected, please select one. If, all the resources are descriptors then you can avoid this step and continue clicking on 'Finish'.
+
 ![User-Guide-6](http://angel539.github.io/extremo/images/user-guide/6.png)
+
+### Querying
+
+![Querying](http://angel539.github.io/extremo/images/queries.gif)
+
+
+
+
 ![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/7.png)
 ![User-Guide-8](http://angel539.github.io/extremo/images/user-guide/8.png)
 ![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
