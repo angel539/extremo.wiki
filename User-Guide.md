@@ -14,6 +14,8 @@ After that, you can invoke the "Extremo" perspective in order to show the views 
 
 ### Presentation of the views
 
+The Extremo perspective shows the Project Navigator (label 1) along with the repository view (label 2), the search results view and the constraint evaluation view (label 3), and the options to import new resources and search entities that are charged in the repository (label 4).
+
 ![User-Guide-3](http://angel539.github.io/extremo/images/user-guide/3.png)
 
 ### Importing resources
