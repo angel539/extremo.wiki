@@ -2,7 +2,7 @@ In this tutorial you will learn how to use the assistant in your modelling proje
 
 Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
 
-### Creating a new Extremo project
+## Creating a new Extremo project
 
 You can create a new Extremo project by choosing the main menu "File -> New -> Project". Select a "New Extremo Project" from the "Extremo" category and continue clicking on "Next" until the end.
 
@@ -12,13 +12,13 @@ After that, you can invoke the "Extremo" perspective in order to show the views 
 
 ![User-Guide-1](http://angel539.github.io/extremo/images/user-guide/1.png)
 
-### Presentation of the views
+## Presentation of the views
 
 The Extremo perspective shows the Project Navigator (label 1) along with the repository view (label 2), the search results view and the constraint evaluation view (label 3), and the options to import new resources and search entities that are charged in the repository (label 4).
 
 ![User-Guide-3](http://angel539.github.io/extremo/images/user-guide/3.png)
 
-### Importing resources
+## Importing resources
 
 Next, we show how to import new resources into the common data model. The Import Resource Wizard Dialog can be invoked by clicking in ![Importing Resources](http://angel539.github.io/extremo/images/package.gif). First, you must select the Extremo Project you are working with, next give a 'Name' and a 'Description' to the repository. Finally, select the local folder where the local resources are located.
 
@@ -32,7 +32,7 @@ Finally, select the resource that acts as schema / descriptor. For example, in t
 
 ![User-Guide-6](http://angel539.github.io/extremo/images/user-guide/6.png)
 
-### Querying
+## Querying
 
 Next figure shows the Eclipse IDE with the Extremo perspective open, which includes the imported resource collection in the repository view (label 1). The meta-model construction phase involved the use of some queries in order to explore the entities saved in the repository. We have provided a catalogue based on accepted quality criteria in conceptual modelling. To open the Query Wizard Dialog click on the ![Querying](http://angel539.github.io/extremo/images/queries.png) icon (label 2).
 
@@ -45,6 +45,12 @@ The next figure shows the query dialog by which any of the defined queries can b
 Some of the queries has parameters based on Primitive Types and others has parameters based on types from the model repository. For example in the query called "A Semantic Node is type of" the user must select the element from the model repository where a semantic node acts as type (descriptor) of a set of descriptions.
 
 ![User-Guide-12](http://angel539.github.io/extremo/images/user-guide/12.png)
+
+Finally, next figure shows the set of resources in the repository view and a set of search results shown in the search view.
+
+![User-Guide-14](http://angel539.github.io/extremo/images/user-guide/14.png)
+
+### List of queries
 
 The full list of queries implemented with the tool are:
 
@@ -64,9 +70,24 @@ The full list of queries implemented with the tool are:
 * **No node is referred from too many others**: In a resource, checks if there is a node that is referred from too many others. Options: maxrefs: PrimitiveTypeParam typed as int and resource: ModelTypeParam typed as Resource.
 * **Hierarchy Splitter**: For a resource, split the nodes in groups. In every group a inheritance hierarchy is left. Options: resource: ModelTypeParam typed as Resource.
 
-![User-Guide-8](http://angel539.github.io/extremo/images/user-guide/8.png)
-![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
-![User-Guide-10](http://angel539.github.io/extremo/images/user-guide/10.png)
-![User-Guide-11](http://angel539.github.io/extremo/images/user-guide/11.png)
-![User-Guide-14](http://angel539.github.io/extremo/images/user-guide/14.png)
+## Integration with a modelling tool and model traversals
 
+The idea of Extremo is to be a modelling assistant easy to integrate in other (meta-)modelling tools. Hence, we have assessed to what extent this integration is feasible, by integrating Extremo with a set of tools developed by third-parties. In some cases, the original code was not accessible, while in others it was. In the first case, we used the UML model editor, the standard Ecore editor and Exeed, an enhanced version of the built-in EMF reflective tree-based editor that enables developers to customize the labels and icons of model elements. All these solutions are based on a TreeEditor, an extensible part of the Eclipse infraestructure.
+
+Then, in upper part of the next figure, there are a set of the action contributions to the pop-up contextual menu. The action contributions provide the mapping between our common data model and the intrinsic model of the TreeEditor. In the lower part of the figure, a set of model traversal operations can be found in order to navigate though the elements. Extremo traversal-functionalities include options such as Reveal On Repository (to reveal the repository that contains the search result), Go To Type (for an element description), and Go To Domain (for an object property).
+
+![User-Guide-8](http://angel539.github.io/extremo/images/user-guide/8.png)
+
+Next figure shows how this is achieved in practice. The repository view of Extremo is shown in the lower part. In this view, the user can select a number of elements that are to be incorporated into the Ecore model editor shown in the upper part. Clicking on the "Create Ecore Structure" action contribution a set of elements from the repository will be added to the meta-model under contruction. Finally, the Ecore editor in the figure shows already the Ecore elements added from the assistant.
+
+![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
+
+## Resource Explorer
+
+Next figure shows the resource explorer. In particular, it shows an instance of our common data model and the relationships between nodes. Since the resource explorer is based on a component for graph-based visualization, the SemanticNode instances are represented as nodes and the ObjectProperty instances are represented as edges of the graph.
+
+![User-Guide-11](http://angel539.github.io/extremo/images/user-guide/11.png)
+
+The resource explorer can be invoked from every resource with an action contribution to the pop-up contextual menu of the repository view.
+
+![User-Guide-10](http://angel539.github.io/extremo/images/user-guide/10.png)
