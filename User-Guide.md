@@ -1,8 +1,16 @@
-### Project Creation
+In this tutorial you will learn how to use the assistant in your modelling project. You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
 
-![User-Guide-1](http://angel539.github.io/extremo/images/user-guide/1.png)
+Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need an specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
+
+### Creating a new Extremo project
+
+You can create a new Extremo project by choosing the main manu File -> New -> Project. Select a "New Extremo Project" from the "Extremo" category and continue clicking on "Next" until the end.
 
 ![User-Guide-2](http://angel539.github.io/extremo/images/user-guide/2.png)
+
+After that, you can invoke the "Extremo" perspective in order to show the views that goes with the plugin. This action can be done clicking in the "Open perspective" option (label 1) and opening the "Extremo" perspective (label 2).
+
+![User-Guide-1](http://angel539.github.io/extremo/images/user-guide/1.png)
 
 ### Presentation of the views
 
