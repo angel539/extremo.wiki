@@ -38,10 +38,31 @@ Next figure shows the Eclipse IDE with the Extremo perspective open, which inclu
 
 ![User-Guide-7](http://angel539.github.io/extremo/images/user-guide/7.png)
 
+The next figure shows the query dialog by which any of the defined queries can be selected (label 1), input values can be given to each of its input parameters, and services can be selected depending on the types of the parameters (label 2).
+
 ![User-Guide-13](http://angel539.github.io/extremo/images/user-guide/13.png)
+
+Some of the queries has parameters based on Primitive Types and others has parameters based on types from the model repository. For example in the query called "A Semantic Node is type of" the user must select the element from the model repository where a semantic node acts as type (descriptor) of a set of descriptions.
+
 ![User-Guide-12](http://angel539.github.io/extremo/images/user-guide/12.png)
 
+The full list of queries implemented with the tool are:
 
+* **A NamedElement has a name**: Checks if a NamedElement object has a name that matches with a value. Options: name: PrimitiveTypeParam typed as string.
+* **All instances of a NamedElement**: Returns all the NamedElements that are instances of another one. Options: type: ModelTypeParam and recursive: PrimitiveTypeParam typed as boolean.
+* **A node with a property with value X**: Checks if a SemanticNode object has a data property which has a concrete value. Options: value: PrimitiveTypeParam typed as string.
+* **A node has more than a number of parents**: Checks if a SemanticNode object has more than a number of supers instances. Options: parents: PrimitiveTypeParam typed as int.
+* **A node has more than a number of children**: Checks if a SemanticNode object has more than a number of subs instances. Options: children: PrimitiveTypeParam typed as int.
+* **Attributes are overloaded**: Checks if a SemanticNode object contains more than a number of DataProperties. Options: maxattrs: PrimitiveTypeParam typed as int.
+* **References are overloaded**: Checks if a n: SemanticNode object contains more than a number of ObjectProperties. Options: maxrefs: PrimitiveTypeParam typed as int.
+* **An abstract node without children**: Checks if a SemanticNode object is abstract and there are no supers instances.
+* **An abstract node with an unique child**: Checks if a SemanticNode object is abstract and it has only a supers instance.
+* **Data Properties Value**: Checks if a DataProperty object has a concrete value. Options: valuefield: PrimitiveTypeParam typed as string.
+* **Nodes without descriptions**: For a resource, split the nodes in two groups. The first one refers to the nodes with descriptions are the second one refers to the nodes without descriptions. Options: resource: ModelTypeParam typed as Resource.
+* **Isolated nodes**: Checks if a resource contains nodes that are isolated. Options: resource: ModelTypeParam typed as Resource.
+* **A hierarchy is too deep**: Checks if a node is too deep on a level of hierarchy. Options: maxdepth: PrimitiveTypeParam typed as int.
+* **No node is referred from too many others**: In a resource, checks if there is a node that is referred from too many others. Options: maxrefs: PrimitiveTypeParam typed as int and resource: ModelTypeParam typed as Resource.
+* **Hierarchy Splitter**: For a resource, split the nodes in groups. In every group a inheritance hierarchy is left. Options: resource: ModelTypeParam typed as Resource.
 
 ![User-Guide-8](http://angel539.github.io/extremo/images/user-guide/8.png)
 ![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
