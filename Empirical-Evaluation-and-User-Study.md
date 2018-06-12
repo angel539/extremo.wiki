@@ -13,8 +13,8 @@ Next, you will be asign to one group, called GROUP 1 and GROUP 2. If you don't h
 ### GROUP 1
 
 Follow the next step to perform the experiment (**they have to be executed in order**):
-1. Sign the following informed consent. [Informed Consent]
-2. Fulfill the following questionnaire. [Questionnaire]
+1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
+2. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Perform the following task. [Task]
 4. Fulfill the following questionnaire. [Questionnaire]
 5. Send the signed informed consent and the fulfilled questionnaire to Angel.MoraS@uam.es
@@ -22,8 +22,8 @@ Follow the next step to perform the experiment (**they have to be executed in or
 ### GROUP 2
 
 Follow the next step to perform the experiment (**they have to be executed in order**):
-1. Sign the following informed consent. [Informed Consent]
-2. Fulfill the following questionnaire. [Questionnaire]
+1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
+2. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Perform the following task. [Task]
 4. Fulfill the following questionnaires. [Questionnaire1] [Questionnaire2]
 5. Send the signed informed consent and the fulfilled questionnaire to Angel.MoraS@uam.es
