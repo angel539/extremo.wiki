@@ -4,7 +4,7 @@ If you are visiting this page, then you are being asked to take part in a resear
 
 During the study, you will receive a set of materials needed for using the tool and evaluate its usufulness. At the end of the experiment, we will compare the accuracy of the resulting models and the effectiveness of the modelling task with respect to not using the assistance. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques.
 
-## Time requiered and task to perform
+## Time required and task to perform
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. During the study, you can be asked to fulfill a set of questionnaires. Some questions can be personal attending to a demographic study. All the data will be guarded for a research purpose. Anonymity is guaranteed.
 
