@@ -16,14 +16,15 @@ Follow the next step to perform the experiment (**they have to be executed in or
 1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
 2. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Perform the following task. [[Task](http://angel539.github.io/extremo/docs/taskC.pdf)]
-4. Fulfill the following questionnaire. [Questionnaire]
-5. Send the signed informed consent and the fulfilled questionnaire to Angel.MoraS@uam.es
+4. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/opinion.pdf)]
+5. Send the signed informed consent and the fulfilled questionnaires to Angel.MoraS@uam.es
 
 ### GROUP 2
 
 Follow the next step to perform the experiment (**they have to be executed in order**):
 1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
 2. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
+3. Read the [User Guide](https://github.com/angel539/extremo/wiki/User-Guide) to learn how to use the tool. 
 3. Perform the following task. [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)]
-4. Fulfill the following questionnaires. [Questionnaire1] [Questionnaire2]
-5. Send the signed informed consent and the fulfilled questionnaire to Angel.MoraS@uam.es
+4. Fulfill the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)] [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
+5. Send the signed informed consent and the fulfilled questionnaires to Angel.MoraS@uam.es
