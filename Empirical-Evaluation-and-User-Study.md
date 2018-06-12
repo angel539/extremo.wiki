@@ -6,7 +6,7 @@ During the study, you will have to construct a meta-model for a predefined task.
 
 If you are in the GROUP 1, you will have to fill out a set of questionnaires and send us your answer to the task.
 
-If you are in the GROUP 2, you will receive a set of materials in order to try the tool and evaluate its usefulness.
+If you are in the GROUP 2, you will receive a set of materials in order to try the tool and evaluate its usefulness. As the GROUP 1, you will have to send us your answer to the task.
 
 At the end of the experiment, we will compare the accuracy of the resulting models and the effectiveness of the modelling task with respect to not using the assistance.
 
