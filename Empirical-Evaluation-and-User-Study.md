@@ -26,5 +26,5 @@ Follow the next step to perform the experiment (**they have to be executed in or
 2. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Read the [User Guide](https://github.com/angel539/extremo/wiki/User-Guide) to learn how to use the tool. 
 3. Perform the following task. [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)]
-4. Fulfill the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/specific.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
+4. Fulfill the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
 5. Send the signed informed consent and the fulfilled questionnaires to Angel.MoraS@uam.es
