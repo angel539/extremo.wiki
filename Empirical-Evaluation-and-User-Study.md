@@ -10,6 +10,8 @@ The study will require about **1 hour** of your time. You have the **right to wi
 
 Next, you will be asign to one group, called GROUP 1 and GROUP 2. If you don't have a clear idea of in which group you are please ask the research stuff.
 
+***
+
 ### GROUP 1
 
 Follow the next step to perform the experiment (**they have to be executed in order**):
@@ -18,6 +20,8 @@ Follow the next step to perform the experiment (**they have to be executed in or
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskC.pdf)] using the following virtual machine [Virtual Machine].
 4. Fulfill the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/opinion.pdf)]
 5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task** in Ecore format and PNG format to Angel.MoraS@uam.es
+
+***
 
 ### GROUP 2
 
@@ -28,3 +32,5 @@ Follow the next step to perform the experiment (**they have to be executed in or
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
 4. Fulfill the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
 5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task** in Ecore format and PNG format to Angel.MoraS@uam.es
+
+***
