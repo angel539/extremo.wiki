@@ -42,7 +42,7 @@ The next figure shows the query dialog by which any of the defined queries can b
 
 ![User-Guide-13](http://angel539.github.io/extremo/images/user-guide/13.png)
 
-Some of the queries has parameters based on Primitive Types and others has parameters based on types from the model repository. For example in the query called "A Semantic Node is type of" the user must select the element from the model repository where a semantic node acts as type (descriptor) of a set of descriptions.
+Some of the queries have parameters based on Primitive Types and others have parameters based on types from the model repository. For example in the query called "A Semantic Node is type of" the user must select the element from the model repository where a semantic node acts as type (descriptor) of a set of descriptions.
 
 ![User-Guide-12](http://angel539.github.io/extremo/images/user-guide/12.png)
 
