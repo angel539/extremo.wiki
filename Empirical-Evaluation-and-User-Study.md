@@ -16,7 +16,7 @@ The study will require about **1 hour** of your time. You have the **right to wi
 
 ## Task to perform
 
-Next, you will be assign to one group, called GROUP 1 and GROUP 2. If you don't have a clear idea of in which group you are please ask the research stuff.
+Next, you will be assign you to one group, called GROUP 1 and GROUP 2. If you don't have a clear idea of in which group you are please ask the research stuff.
 
 ***
 
