@@ -3,16 +3,19 @@ Extremo is an open source tool that provides assistance during the modelling pro
 This training teaches how to use the assistant in your modelling project. Specifically, this training teaches:
 
 * How to install the assistant setting up the required software and configure the IDE.
-* How to create a new Extremo project.
+* How to create a new Extremo project and presentation of the tool.
 * How to import resources into the assistant.
 * How to query the imported resources.
 * How to integrate the gathered information into a model under-construction.
 
-You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
+Starting points:
 
-Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
+## Installation
 
-## Creating a new Extremo project
+You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section. Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
+
+## Presentation of the tool
+### Creating a new Extremo project
 
 You can create a new Extremo project by choosing the main menu "File -> New -> Project". Select a "New Extremo Project" from the "Extremo" category and continue clicking on "Next" until the end.
 
@@ -22,7 +25,7 @@ After that, you can invoke the "Extremo" perspective in order to show the views 
 
 ![User-Guide-1](http://angel539.github.io/extremo/images/user-guide/1.png)
 
-## Presentation of the views
+### Presentation of the views
 
 The Extremo perspective shows the Project Navigator (label 1) along with the repository view (label 2), the search results view and the constraint evaluation view (label 3), and the options to import new resources and search entities that are charged in the repository (label 4).
 
@@ -92,7 +95,7 @@ Next figure shows how this is achieved in practice. The repository view of Extre
 
 ![User-Guide-9](http://angel539.github.io/extremo/images/user-guide/9.png)
 
-## Resource Explorer
+### Resource Explorer
 
 Next figure shows the resource explorer. In particular, it shows an instance of our common data model and the relationships between nodes. Since the resource explorer is based on a component for graph-based visualization, the SemanticNode instances are represented as nodes and the ObjectProperty instances are represented as edges of the graph.
 
