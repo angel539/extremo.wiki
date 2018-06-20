@@ -1,3 +1,7 @@
+**Get an overview of the tool with the following [slides](angel539.github.io/extremo/slides/article.pdf).**
+
+***
+
 Extremo is an open source tool that provides assistance during the modelling process. It offers an extensible approach to extract information from a set of technical spaces. This heterogeneous information is stored in a common data model, so that it can be queried and visualized in a uniform way.
 
 This training teaches how to use the assistant in your modelling project. Specifically, this training teaches:
