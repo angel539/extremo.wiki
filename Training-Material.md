@@ -8,8 +8,6 @@ This training teaches how to use the assistant in your modelling project. Specif
 * How to query the imported resources.
 * How to integrate the gathered information into a model under-construction.
 
-Starting points:
-
 ## Installation
 
 You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section. Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
