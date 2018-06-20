@@ -1,4 +1,14 @@
-In this tutorial you will learn how to use the assistant in your modelling project. You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
+Extremo is an open source tool that provides assistance during the modelling process. It offers an extensible approach to extract information from a set of technical spaces. This heterogeneous information is stored in a common data model, so that it can be queried and visualized in a uniform way.
+
+This training teaches how to use the assistant in your modelling project. Specifically, this training teaches:
+
+* How to install the assistant setting up the required software and configure the IDE.
+* How to create a new Extremo project.
+* How to import resources into the assistant.
+* How to query the imported resources.
+* How to integrate the gathered information into a model under-construction.
+
+You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
 
 Then, this tutorial is designed for the Eclipse Modelling Framework (EMF) users that pretend to receive assistance reusing existing knowledge in a variety of information sources. To use this tutorial you do not need a specific level of expertise, but it is supposed you have experience in meta-modelling with EMF and the modelling techniques in order to understand the context of the tool.
 
