@@ -1,4 +1,4 @@
-**Get an overview of the tool with the following [slides](angel539.github.io/extremo/slides/article.pdf).**
+**Get an overview of the tool with the following [slides](http://angel539.github.io/extremo/slides/article.pdf).**
 
 ***
 
