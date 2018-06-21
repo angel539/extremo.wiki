@@ -1,5 +1,3 @@
-## Extremo: A tool for modelling and meta-modelling assistance.
-
 Extremo is a project made by [MISO group](http://www.miso.es/) in collaboration with [BIG group](https://www.big.tuwien.ac.at/) that aims at providing modelling and meta-modelling assistance. The approach gathers heterogeneous information sources in various technological spaces, and represents them uniformly in a common data model. This enables their uniform querying, by means of an extensible mechanism, which can make use of services, e.g., for synonym search and word sense analysis. The query results can then be easily incorporated into the (meta-)model being built.
 
 ### What are the features / functionalities of the system?
