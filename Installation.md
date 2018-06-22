@@ -16,7 +16,7 @@ Select the "list of features" and continue with the installation process until t
 
 In order to integrate Extremo in a maven-based application and use the latest artifact available on maven central add the following dependency in your pom file:
 
-**<Pending to upload to a mvn repository>**
+**Pending to upload to a mvn repository**
 
 
 
