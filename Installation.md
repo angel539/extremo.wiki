@@ -18,7 +18,9 @@ In order to integrate Extremo in a maven-based application and use the latest ar
 
 **Pending to upload to a mvn repository**
 
-This integration has been possible thanks to awesome tutorials and references such as: [Eclipse CBI](http://www.eclipse.org/community/eclipse_newsletter/2013/august/article3.php), [Apache Maven](https://maven.apache.org/install.html), [the OSSRH Guide](https://central.sonatype.org/pages/ossrh-guide.html) and [others](https://blog.sonatype.com/2010/11/what-to-do-when-nexus-returns-401/). More: [Basic example of a POM](https://github.com/simpligility/ossrh-demo)
+This integration has been possible thanks to awesome tutorials and references such as: [Eclipse CBI](http://www.eclipse.org/community/eclipse_newsletter/2013/august/article3.php), [Apache Maven](https://maven.apache.org/install.html), [the OSSRH Guide](https://central.sonatype.org/pages/ossrh-guide.html) and [others](https://blog.sonatype.com/2010/11/what-to-do-when-nexus-returns-401/).
+
+More: [Basic example of a POM](https://github.com/simpligility/ossrh-demo)
 
 
 
