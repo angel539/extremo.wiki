@@ -1,6 +1,6 @@
 In this tutorial you will learn how to use the assistant in your modelling project. You can download the tool following the instructions you will find in the [Installation](https://github.com/angel539/extremo/wiki/Installation) section.
 
-Before taking a look to these videos, we recommend you to read the [first part](https://github.com/angel539/extremo/wiki/User-Guide) of this user guide.
+Before taking a look to these videos, we recommend you to read the [first part](https://github.com/angel539/extremo/wiki/Training-Material) of this user guide.
 
 Video Demo I:
 
