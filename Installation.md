@@ -5,6 +5,7 @@ Next, we show the different ways to install Extremo. Our plugin is bundled as an
 * [Java version 1.8](https://www.java.com/es/download/)
 * [Eclipse Mars 2.0 (v4.5.2)](http://www.eclipse.org/downloads/packages/release/Mars/2)
 * [EMF 2.12](http://download.eclipse.org/modeling/emf/emf/builds/release/2.12/index.html)
+* [NeoEMF 1.0.2](http://www.atlanmod.org/NeoEMF/releases/latest/plugin/)
 
 ## Eclipse Update Site
 
