@@ -1,4 +1,10 @@
-This page shows the different ways to install Extremo. Our plugin is bundled as an Eclipse plugin available as an update site. In addition, a maven artifact is available on maven central in order to extend the tool with a new query or integration mechanism.
+Next, we show the different ways to install Extremo. Our plugin is bundled as an Eclipse plugin available as an update site. In addition, a maven artifact is available on maven central in order to extend the tool with a new query or integration mechanism.
+
+## System Requirements
+
+* [Java version 1.8](https://www.java.com/es/download/)
+* [Eclipse Mars 2.0 (v4.5.2)](http://www.eclipse.org/downloads/packages/release/Mars/2)
+* [EMF 2.12](http://download.eclipse.org/modeling/emf/emf/builds/release/2.12/index.html)
 
 ## Eclipse Update Site
 
