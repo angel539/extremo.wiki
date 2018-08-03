@@ -12,9 +12,8 @@ Next, we show the different ways to install Extremo. Our plugin is bundled as an
 Follow these steps in order:
 
 1. Start Eclipse and go to "Help > Install New Software..."
-2. Add the following remote site: [Update-Site](http://angel539.github.io/extremo/update-site/)
-3. Select the feature Extremo.
-4. Continue with "Install..."
+2. Add the following remote site: [Update-Site](http://angel539.github.io/extremo/update-site/) and select the feature Extremo.
+3. Continue until "Install..."
 
 ![Installation1](http://angel539.github.io/extremo/update-site/images/1.png)
 
