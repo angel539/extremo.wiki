@@ -2,6 +2,8 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 **Video Demo: Importing resources (data injection) and performing predicate-based searches with services and without services.**
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/eM-zszUPkn0/0.jpg)](https://youtu.be/B8dwMoS2na0)
+
 Detailed results can be checked here: [Results](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)
 
 ***
