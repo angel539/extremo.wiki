@@ -1,4 +1,6 @@
-In order to provide an evaluation of the performance of the tool, we generated 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively of two types (Male and Female) that contain two attributes: [name: String, age: int]. We imported the 12 models, originally in XMI format to our common data model and we checked that all the imported models maintain all the information from the original sources.
+In order to provide an evaluation about the performance of the tool, we generated 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively of two types (Male and Female) that contain two attributes: [name: String, age: int]. We imported the 12 models, originally in XMI format to our common data model and we checked that all the imported models maintain all the information from the original sources.
+
+Detailed results can be checked here: [Results](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)
 
 ***
 
