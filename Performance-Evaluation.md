@@ -1,6 +1,6 @@
 In order to provide an evaluation about the performance of the tool, we generated 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively of two types (Male and Female) that contain two attributes: [name: String, age: int]. We imported the 12 models, originally in XMI format to our common data model and we checked that all the imported models maintain all the information from the original sources.
 
-#### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
+### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
 
 **Video Demo** showing a moment during the execution of the experiment:
 
@@ -12,7 +12,7 @@ In order to provide an evaluation about the performance of the tool, we generate
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
 
-The Big O
+**The Big O**
 
 |                   | Best Case     | Average Case   | Worst Case     |
 | ----------------- | ------------- | -------------- | -------------- |
