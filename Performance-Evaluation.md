@@ -12,6 +12,13 @@ In order to provide an evaluation about the performance of the tool, we generate
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
 
+The Big O
+
+|                   | Best Case     | Average Case   | Worst Case     |
+| ----------------- | ------------- | -------------- | -------------- |
+| Without Services  | O(n)          | O(n)           | O(n)           |
+| With Services     | O(n)          | O(n*factor)    | O(n^2)         |
+
 **Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
 
 ***
