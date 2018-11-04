@@ -16,8 +16,8 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 |                   | Best Case     | Average Case   | Worst Case     |
 | ----------------- | ------------- | -------------- | -------------- |
-| Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)O(n)          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)O(n)           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)O(n)           |
-| With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)O(n)          | ![e49638](https://placehold.it/15/e49638/000000?text=+)O(n*factor)    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)O(n^2)         |
+| Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
+| With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
 
 **Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
 
