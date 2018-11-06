@@ -24,6 +24,16 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ***
 
+### **Experiment 3**: Custom queries (engine driven by the user code)
+
+**Video Demo** showing a moment during the execution of the experiment:
+
+**Screencasts** taken during the execution of the experiment:
+
+**The Big O**
+
+***
+
 **Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
 
 ***
