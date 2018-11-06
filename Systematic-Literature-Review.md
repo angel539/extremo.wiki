@@ -1,3 +1,5 @@
+In order to follow the process and manage the reviewing of the documents we will use [ReLis](http://relis.iro.umontreal.ca), a modeling tool for conducting systematic reviews iteratively.
+
 | Screencasts   |
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/2.png)
