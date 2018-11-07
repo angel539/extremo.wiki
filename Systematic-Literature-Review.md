@@ -1,5 +1,7 @@
 In order to follow the process and manage the reviewing of the documents we will use [ReLis](http://relis.iro.umontreal.ca), a modeling tool for conducting systematic reviews iteratively.
 
+### Search
+
 **Screencasts**
 
 | Project Configuration   |
