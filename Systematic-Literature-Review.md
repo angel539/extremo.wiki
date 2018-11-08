@@ -18,7 +18,7 @@ In order to follow the process and manage the reviewing of the documents we will
 | ------------- |
 [Importing](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/9.png) / [Imported](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/4.png)
 
-**Papers selected**
+**Papers selected (.bib references)**
 
 | IEEEXplore   |
 | ------------- |
