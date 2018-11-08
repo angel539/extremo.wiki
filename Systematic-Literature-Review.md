@@ -1,6 +1,8 @@
 In order to follow the process and manage the reviewing of the documents we will use [ReLis](http://relis.iro.umontreal.ca), a modeling tool for conducting systematic reviews iteratively.
 
-### Search
+### 1. Research goal
+
+### 2. Search
 
 **Screencasts**
 
@@ -33,3 +35,5 @@ Query 1 (discarded) / [Query 2](https://github.com/angel539/extremo/blob/gh-page
 | ScienceDirect   |
 | ------------- |
 [Query 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/scienceDirect-query1.bib) / [Query 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/scienceDirect-query2.bib) / [Query 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/scienceDirect-query3.bib)
+
+### 3. Screening of papers
