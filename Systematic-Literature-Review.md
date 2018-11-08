@@ -6,7 +6,7 @@ In order to follow the process and manage the reviewing of the documents we will
 
 | Project Configuration   |
 | ------------- |
-[DSL](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/1.png) / [Editor Generation](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/2.png) / [Project Dashboard](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/3.png)
+[Reviewing Protocol Definition (DSL)](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/1.png) / [Editor Generation](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/2.png) / [Project Dashboard](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/3.png)
 
 | Searching   |
 | ------------- |
