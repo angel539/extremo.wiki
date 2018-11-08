@@ -24,4 +24,4 @@ In order to follow the process and manage the reviewing of the documents we will
 
 | SpringerLink   |
 | ------------- |
-[Query 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/springerLink-query1.bib) / [Query 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/springerLink-query2.bib) / [Query 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/ieeeXplore-query3.bib)
+[Query 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/springerLink-query1.bib) / [Query 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/springerLink-query2.bib) / [Query 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/springerLink-query3.bib)
