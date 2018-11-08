@@ -10,7 +10,7 @@ In order to follow the process and manage the reviewing of the documents we will
 
 | Searching   |
 | ------------- |
-[IEEEXplore](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/6.png) / [SpringerLink 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/7.png) / [SpringerLink 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/8.png) / [SpringerLink 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/10.png) / [ScienceDirect 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/11.png) / [Zotero](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/12.png)
+[IEEEXplore](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/6.png) / [SpringerLink 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/7.png) / [SpringerLink 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/8.png) / [SpringerLink 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/10.png) / [ScienceDirect 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/11.png) / [ACM 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/13.png) / [Filtering with Zotero](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/12.png)
 
 | Importing refs on ReLis   |
 | ------------- |
