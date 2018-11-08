@@ -10,7 +10,7 @@ In order to follow the process and manage the reviewing of the documents we will
 
 | Searching   |
 | ------------- |
-[Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/6.png) / [Image 5](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/7.png) / [Image 6](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/8.png) / [Image 7](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/10.png) / [ScienceDirect 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/11.png)
+[IEEEXplore](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/6.png) / [SpringerLink 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/7.png) / [SpringerLink 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/8.png) / [SpringerLink 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/10.png) / [ScienceDirect 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/11.png) / [Zotero](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/12.png)
 
 | Importing refs on ReLis   |
 | ------------- |
