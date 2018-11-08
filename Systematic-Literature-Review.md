@@ -28,7 +28,7 @@ In order to follow the process and manage the reviewing of the documents we will
 
 | ACM-DL   |
 | ------------- |
-Query 1 (discarded) / [Query 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/acm-query2.bib) / [Query 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/scienceDirect-query3.bib)
+Query 1 (discarded) / [Query 2](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/acm-query2.bib) / [Query 3](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/acm-query3.bib)
 
 | ScienceDirect   |
 | ------------- |
