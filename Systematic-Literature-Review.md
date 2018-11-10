@@ -42,4 +42,4 @@ Query 1 (discarded) / [Query 2](https://github.com/angel539/extremo/blob/gh-page
 
 | Phase 1. Excluding papers considered off-topic    |
 | ------------- |
-[Reviewer 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/15.png) / [Reviewer 1](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/16.png)
+[Reviewer 1 20%](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/15.png) / [Reviewer 1 70%](https://github.com/angel539/extremo/blob/gh-pages/images/systematic-literature-review/16.png)
