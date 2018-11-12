@@ -1,4 +1,15 @@
-In order to provide an evaluation about the performance of the tool, we generated 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively of two types (Male and Female) that contain two attributes: [name: String, age: int]. We imported the 12 models, originally in XMI format to our common data model and we checked that all the imported models maintain all the information from the original sources.
+### **Settings**
+
+In order to provide an evaluation about the performance of the tool, we generated 2 sets of 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively. The models were generated according to two metamodels.
+
+Model Set #1: Persons. These models contain elements of two types (Male and Female) with two attributes: [name: String, age: int].
+
+Model Set #2: Petri Nets. These models contain nodes (Node) of two types interrelated with arcs of two types (Arcs).
+
+The first set, according to a metamodel without relations between the elements. That means, isolated entities.
+The second set, according to a metamodel with entities related between them. 
+
+We imported the 12 models, originally in XMI format to our common data model and we checked that all the imported models maintain all the information from the original sources.
 
 ***
 
