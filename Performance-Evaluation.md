@@ -1,4 +1,4 @@
-### **Settings**
+### **Experiment Settings**
 
 In order to provide an evaluation about the performance of the tool, we generated 2 sets of 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively. The models were generated according to two metamodels.
 
