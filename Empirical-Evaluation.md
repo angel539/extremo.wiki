@@ -6,11 +6,11 @@ If you are visiting this page, then you are being asked to take part in a resear
 
 This study consists in evaluating the usability, the accuracy in the solutions provided and the efficacy of our approach for assisting in the development of complete DSL implementations.
 
-Then, you will be asked to check first a set of:
-* [Training Material](https://github.com/angel539/extremo/wiki/Training-Material)
+Then, you will be asked to check first a set of...
+* [Training Materials](https://github.com/angel539/extremo/wiki/Training-Material)
 * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
 
-Before perform the experiment:
+... before performing the experiment:
 * [User Study](https://github.com/angel539/extremo/wiki/Empirical-Evaluation-and-User-Study)
 
 ***
