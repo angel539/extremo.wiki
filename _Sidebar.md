@@ -4,7 +4,7 @@
 * [Empirical Evaluation](https://github.com/angel539/extremo/wiki/Empirical-Evaluation)
   * [Training Material](https://github.com/angel539/extremo/wiki/Training-Material)
   * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
-  * [Instructions](https://github.com/angel539/extremo/wiki/Empirical-Evaluation-and-User-Study)
+  * [Instructions](https://github.com/angel539/extremo/wiki/Instructions)
 * [Systematic Literature Review](https://github.com/angel539/extremo/wiki/Systematic-Literature-Review)
 
 
