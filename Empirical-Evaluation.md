@@ -11,7 +11,7 @@ Then, you will be asked to check first a set of...
 * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
 
 ... before performing the experiment:
-* [User Study](https://github.com/angel539/extremo/wiki/Empirical-Evaluation-and-User-Study)
+* [User Study](https://github.com/angel539/extremo/wiki/Instructions)
 
 ***
 
