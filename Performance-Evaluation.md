@@ -32,7 +32,7 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ### **Experiment 3**: Custom queries (engine driven by the user code)
 
-Some **Video Demos** showing a moment during the execution of the experiment. Just a word of advice, grab some popcorns 👍 , it is more than 2 hours...
+Some **Video Demos** showing a moment during the execution of the experiment. Just a word of advice, grab some popcorns 👍.
 
 Custom queries applied over models conforming the set 1:
 
