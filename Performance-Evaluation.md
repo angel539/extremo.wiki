@@ -50,6 +50,8 @@ Custom queries applied over models conforming the set 1:
 
 **Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
 
+I know you love [graphs](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubchart?oid=1516874995&format=interactive)... 
+
 ***
 
 Experiments were executed in a laptop computer running MacOS Mojave with an Intel Core i5 processor (1,3 GHz), 8 GB of DDR3 SDRAM (1600MHz), and a PCIe SSD. The Eclipse version is 4.5.2 (Mars.2) running Java SE Runtime Environment version 1.8 (specifically, build 1.8.0-b16).
