@@ -32,9 +32,17 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ### **Experiment 3**: Custom queries (engine driven by the user code)
 
-**Video Demo** showing a moment during the execution of the experiment:
+Some **Video Demos** showing a moment during the execution of the experiment. Just a word of advice, grab some popcorns, it is more than 2 hours...
+
+Custom queries applied over models conforming the set 1:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
 
 **Screencasts** taken during the execution of the experiment:
+
+| Screencasts   |
+| ------------- |
+[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png)
 
 **The Big O**
 
