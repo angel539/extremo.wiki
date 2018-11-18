@@ -46,8 +46,6 @@ Custom queries applied over models conforming the set 1:
 
 **The Big O**
 
-I know you love [graphs](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubchart?oid=1516874995&format=interactive)...
-
 ***
 
 **Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
