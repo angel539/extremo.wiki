@@ -38,11 +38,15 @@ Custom queries applied over models conforming the set 1:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
 
+Or... if two hours and a half is too much, here you have another version of the experiment executing a test with a Java Class...
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NR8jFdG_ebU/0.jpg)](https://youtu.be/NR8jFdG_ebU)
+
 **Screencasts** taken during the execution of the experiment:
 
 | Screencasts   |
 | ------------- |
-[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png)
+[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png) / [Image 5](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/9.png)
 
 **The Big O**
 
