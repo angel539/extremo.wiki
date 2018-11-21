@@ -38,7 +38,7 @@ Custom queries applied over models conforming the set 1:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
 
-Or... if two hours and a half is too much, here you have another version of the experiment executing a test with a Java Class...
+Or... if two hours and a half are too much, here you have another version of the experiment executing a test with a Java Class...
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NR8jFdG_ebU/0.jpg)](https://youtu.be/NR8jFdG_ebU)
 
