@@ -10,6 +10,14 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
 
+**The Big O Analysis**
+
+|                   | Best Case     | Average Case   | Worst Case     |
+| ----------------- | ------------- | -------------- | -------------- |
+| Data Injection     | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_          | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
+| Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
+| With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
+
 **Video Demo** showing a moment during the execution of the experiment:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B8dwMoS2na0/0.jpg)](https://youtu.be/B8dwMoS2na0)
@@ -20,7 +28,18 @@ In order to provide an evaluation about the performance of the tool, we generate
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
 
-**The Big O**
+***
+
+**Results obtained:**
+
+[Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml)
+[Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
+
+***
+
+### **Experiment 2**: Results obtained for the Custom queries (engine driven by the user code)
+
+**The Big O Analysis**
 
 |                   | Best Case     | Average Case   | Worst Case     |
 | ----------------- | ------------- | -------------- | -------------- |
@@ -28,17 +47,9 @@ In order to provide an evaluation about the performance of the tool, we generate
 | Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
 | With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
 
-***
-
-### **Experiment 3**: Custom queries (engine driven by the user code)
-
-Some **Video Demos** showing a moment during the execution of the experiment. Just a word of advice, grab some popcorns 👍.
-
-Custom queries applied over models conforming the set 1:
+**Video Demos** showing a moment during the execution of the experiment:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
-
-Or... if two hours and a half are too much, here you have another version of the experiment executing a test with a Java Class...
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NR8jFdG_ebU/0.jpg)](https://youtu.be/NR8jFdG_ebU)
 
@@ -47,8 +58,6 @@ Or... if two hours and a half are too much, here you have another version of the
 | Screencasts   |
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png) / [Image 5](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/9.png)
-
-**The Big O**
 
 ***
 
