@@ -37,7 +37,7 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ***
 
-### **Experiment 2**: Results obtained for the Custom queries (engine driven by the user code)
+### **Experiment 2**: Custom queries (engine driven by the user code)
 
 **Video Demos** showing a moment during the execution of the experiment:
 
