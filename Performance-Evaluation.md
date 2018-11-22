@@ -61,7 +61,9 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ***
 
-**Results: [Detailed results can be checked here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQmkQimdYfVG_sRA59hpn5YfO_WcRh9lixfy9a9PxVx0EdRUqbi7hamnIGk3BPuCZQV-FsLy1dVuCzS/pubhtml)**
+**Results obtained:**
+
+[Custom Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vS0VnwANkyQrgC1h4SKkIMjtgb6rqzsboIm8xyKPqfNvWFooWtbQiM0-lClirescKZM-VueWB01lC7h/pubhtml)
 
 ***
 
