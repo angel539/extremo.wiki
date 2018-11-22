@@ -39,16 +39,6 @@ In order to provide an evaluation about the performance of the tool, we generate
 
 ### **Experiment 2**: Results obtained for the Custom queries (engine driven by the user code)
 
-**The Big O Analysis**
-
-|                   | Best Case     | Average Case   | Worst Case     |
-| ----------------- | ------------- | -------------- | -------------- |
-| Nodes without descriptions | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_          | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
-| Isolated nodes | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
-| Nodes too deep | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
-| Nodes referred from too many others | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_ |
-| Nodes Splitter | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_ |
-
 **Video Demos** showing a moment during the execution of the experiment:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
