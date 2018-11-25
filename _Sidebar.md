@@ -1,7 +1,7 @@
 * [Home](https://github.com/angel539/extremo/wiki)
 * [Installation](https://github.com/angel539/extremo/wiki/Installation)
 * [Performance Evaluation](https://github.com/angel539/extremo/wiki/Performance-Evaluation)
-* [Case Studies](https://github.com/angel539/extremo/wiki/Case-Studies) 
+* [Gallery of Case Studies](https://github.com/angel539/extremo/wiki/Case-Studies) 
 * [Empirical Evaluation](https://github.com/angel539/extremo/wiki/Empirical-Evaluation)
   * [Training Material](https://github.com/angel539/extremo/wiki/Training-Material)
   * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
