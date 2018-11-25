@@ -12,6 +12,6 @@ We will use a set of resources and descriptions taken from:
 1. Projects involved in the [Object Management Group (OMG) Finance Domain Task Force](https://www.omg.org/fdtf/projects.htm) such as [FIBO](https://spec.edmcouncil.org/fibo/);
 2. [_Blondie_, the Blockchain Ontology with Dynamic Extensibility](https://hedugaro.github.io/Linked-Blockchain-Data/);
 3. Ecore files available on the OMG repository with standard meta-models, such as BMM, BPMN, CMMN, DMN, SBVR and SPEM;
-4. [Ecore files freely available](https://github.com/Nasdanika/examples/blob/master/org.nasdanika.examples.bank/model/bank.ecore) to describe specific concepts such as \code{Bank} or \code{Transaction}
+4. [Ecore files freely available](https://github.com/Nasdanika/examples/blob/master/org.nasdanika.examples.bank/model/bank.ecore) to describe specific concepts such as **Bank** or **Transaction**
 
 The whole set of resources can be found [here](https://github.com/angel539/extremo/tree/gh-pages/resources/finantial-domain).
