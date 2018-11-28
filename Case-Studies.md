@@ -15,3 +15,4 @@ _**List of Resources:**_
 _**References:**_
 1. [EDM Council](https://edmcouncil.org/)
 2. [Definition of finantial contracts using blockchain](https://link.springer.com/article/10.1007/s12599-017-0507-z)
+3. [Learn something new every day](https://www.economist.com/special-report/2014/05/13/swap-you)
