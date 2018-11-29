@@ -34,7 +34,11 @@ swap InsuranceSwap{
 	service calculateEuribor(): EURIBOR 
 }
 ```
-> We will describe a Plain Vanilla Swap between two companies. Thus, it contains two _legs_ or parts involved in the swapping process that must specify the notional principal amount, the start and the end year, the schedule for the payments and the currency (all of them gathered in the _transfer_ entity. In addition, each leg has to choose a type of rate to operate depending on the conditions of the swapping agreement, and a mediator that can be another company or bank. When a swapping is to be executed (_execute_) an external entity validates the process (_validator_). The execution of the swapping process implies a set of _tasks_ that can refer to other entities. Each task has to be performed in order and after that, the contract can be actually submitted to the ledger defined by an account ensuring the transactions.
+> We will describe a Plain Vanilla Swap between two companies. Thus, it contains two _legs_ or parts involved in the swapping process that must specify the notional principal amount, the start and the end year, the schedule for the payments and the currency (all of them gathered in the _transfer_ entity. In addition, each leg has to choose a type of rate to operate depending on the conditions of the swapping agreement, and a mediator that can be another company or bank.
+```
+
+```
+> When a swapping is to be executed (_execute_) an external entity validates the process (_validator_). The execution of the swapping process implies a set of _tasks_ that can refer to other entities. Each task has to be performed in order and after that, the contract can be actually submitted to the ledger defined by an account ensuring the transactions.
 
 _**References:**_
 1. [EDM Council](https://edmcouncil.org/)
