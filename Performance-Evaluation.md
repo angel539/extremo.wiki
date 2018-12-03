@@ -10,7 +10,7 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 **1. Performing the experiment**
 
-> **[Video Demo](https://youtu.be/B8dwMoS2na0)** showing a moment during the execution of the experiment.
+> **[Video Demo](https://youtu.be/B8dwMoS2na0)** showing a moment during the execution of the experiment using the tool.
 
 > **Some screencasts** taken during the execution of the experiment:
 
@@ -36,7 +36,7 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 **1. Performing the experiment**
 
-> **Video [Demo 1](https://youtu.be/bg-EhvNYQW8) and [2](https://youtu.be/NR8jFdG_ebU)** showing some moments during the execution of the experiment.
+> **Video [Demo 1](https://youtu.be/bg-EhvNYQW8) and [2](https://youtu.be/NR8jFdG_ebU)** showing some moments during the execution of the experiment using the tool.
 
 > **Some screencasts** taken during the execution of the experiment:
 
