@@ -1,14 +1,10 @@
 ### **Experiment Settings**
 
-In order to provide an evaluation about the performance of the tool, we generated 2 sets of 12 models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) with 10 to 50000 objects respectively. The models were generated according to two metamodels.
-
-**Model Set #1 (without cross-references)**: [Metamodel "Persons"](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/persons.png). These models contain elements of two types (Male and Female) with two attributes: [name: String, age: int]. Entities were generated without relations between them, that means, containing isolated elements. [[models](https://drive.google.com/file/d/1KKxrjt_zVijSl11HPoywj7bmgu-o9uOe/view?usp=sharing)]
-
-**Model Set #2 (with cross-references)**: [Metamodel "Petri Nets"](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/petrinets.png). These models contain nodes of two types (Places and Transitions) interrelated with arcs of two types to represent the arcs from places to transitions and vice versa. [[models](https://drive.google.com/file/d/1IQHMD_zJwqmoSY5I_FjmmOzWlupGzZBg/view?usp=sharing)]
+We generated 2 sets of models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) from the AtlanMod team with sizes ranging from 10 to 50.000 objects respectively. We generated 5 models for each size and executed the experiments 3 times. For the [first set](https://drive.google.com/file/d/1KKxrjt_zVijSl11HPoywj7bmgu-o9uOe/view?usp=sharing) we used a meta-model describing people, while the [second](https://drive.google.com/file/d/1IQHMD_zJwqmoSY5I_FjmmOzWlupGzZBg/view?usp=sharing) we used a meta-model of Petri Nets.
 
 ***
 
-### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
+#### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
 
 **The Big O Analysis**
 
