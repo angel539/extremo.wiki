@@ -6,9 +6,19 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 ***
 
-#### **Experiment 1 and 2**: Data Injection and Predicate-based queries (with and w/o services)
+#### _**Data Injection and Predicate-based queries**_
 
-**The Big O Analysis**
+**1. Performing the experiment**
+
+> **[Video Demo](https://youtu.be/B8dwMoS2na0)** showing a moment during the execution of the experiment.
+
+> **Some screencasts** taken during the execution of the experiment:
+
+| Screencasts   |
+| ------------- |
+[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
+
+**2. Results**
 
 |                   | Best Case     | Average Case   | Worst Case     |
 | ----------------- | ------------- | -------------- | -------------- |
@@ -16,41 +26,29 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 | Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
 | With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
 
-**Video Demo** showing a moment during the execution of the experiment:
+> **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B8dwMoS2na0/0.jpg)](https://youtu.be/B8dwMoS2na0)
-
-**Screencasts** taken during the execution of the experiment:
-
-| Screencasts   |
-| ------------- |
-[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
+**3. Discussion**
 
 ***
 
-**Results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
+#### _**Custom queries**_
 
-***
+**1. Performing the experiment**
 
-### **Experiment 2**: Custom queries (engine driven by the user code)
+> **Video [Demo 1](https://youtu.be/bg-EhvNYQW8) and [2](https://youtu.be/NR8jFdG_ebU)** showing some moments during the execution of the experiment.
 
-**Video Demos** showing a moment during the execution of the experiment:
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/bg-EhvNYQW8/0.jpg)](https://youtu.be/bg-EhvNYQW8)
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NR8jFdG_ebU/0.jpg)](https://youtu.be/NR8jFdG_ebU)
-
-**Screencasts** taken during the execution of the experiment:
+> **Some screencasts** taken during the execution of the experiment:
 
 | Screencasts   |
 | ------------- |
 [Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png) / [Image 5](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/9.png) / [Image 6](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/10.png)
 
-***
+**2. Results**
 
-**Results obtained:**
+> **File with raw results:** [Custom Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vS0VnwANkyQrgC1h4SKkIMjtgb6rqzsboIm8xyKPqfNvWFooWtbQiM0-lClirescKZM-VueWB01lC7h/pubhtml)
 
-[Custom Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vS0VnwANkyQrgC1h4SKkIMjtgb6rqzsboIm8xyKPqfNvWFooWtbQiM0-lClirescKZM-VueWB01lC7h/pubhtml)
+**3. Discussion**
 
 ***
 
