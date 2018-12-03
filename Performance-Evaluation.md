@@ -20,15 +20,15 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 **2. Results**
 
+> **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
+
+**3. Discussion**
+
 |                   | Best Case     | Average Case   | Worst Case     |
 | ----------------- | ------------- | -------------- | -------------- |
 | Data Injection     | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_          | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
 | Without Services  | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_           |
 | With Services     | ![c5f531](https://placehold.it/15/c5f531/000000?text=+)_O(n)_          | ![e49638](https://placehold.it/15/e49638/000000?text=+)_O(n*factor)_    | ![ff4500](https://placehold.it/15/ff4500/000000?text=+)_O(n^2)_         |
-
-> **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
-
-**3. Discussion**
 
 ***
 
