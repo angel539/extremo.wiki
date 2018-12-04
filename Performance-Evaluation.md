@@ -1,5 +1,5 @@
-In this section we report on a set of experiments that illustrate the efficiency and scalability of Extremo. We start by describing their common setup, follow by describing an experiment evaluating
-data injection, performing a set of queries and the data results obtained.
+In this section we report on a set of experiments that illustrate the efficiency and scalability of Extremo. We start by describing their [common setup](https://github.com/angel539/extremo/wiki/Performance-Evaluation#experiment-settings), follow by describing an experiment evaluating
+[data injection](https://github.com/angel539/extremo/wiki/Performance-Evaluation#data-injection), performing a set of queries ([predicate-based](https://github.com/angel539/extremo/wiki/Performance-Evaluation#predicate-based-queries) and [custom](https://github.com/angel539/extremo/wiki/Performance-Evaluation#custom-queries)) and the [results obtained](https://github.com/angel539/extremo/wiki/Performance-Evaluation#data-sets-videos-and-screencast).
 
 #### **Experiment Settings**
 
