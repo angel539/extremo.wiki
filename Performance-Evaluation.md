@@ -20,6 +20,10 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 **2. Results**
 
+|                   | Set #1                         | Set #2                          | 
+|                   | Mean          | Median         | Mean           | Median         | 
+| ----------------- | ------------- | -------------- | -------------- | -------------- |
+
 > **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
 
 **3. Discussion**
