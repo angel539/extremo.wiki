@@ -1,3 +1,6 @@
+In this section we report on a set of experiments that illustrate the efficiency and scalability of Extremo. We start by describing their common setup, follow by describing an experiment evaluating
+data injection, performing a set of queries and the data results obtained.
+
 #### **Experiment Settings**
 
 We generated 2 sets of models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) from the AtlanMod team with sizes ranging from 10 to 50.000 objects respectively. We generated 5 models for each size and executed the experiments 3 times. For the [first set](https://drive.google.com/file/d/1KKxrjt_zVijSl11HPoywj7bmgu-o9uOe/view?usp=sharing) we used a meta-model describing [people](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/people.png), while for the [second](https://drive.google.com/file/d/1IQHMD_zJwqmoSY5I_FjmmOzWlupGzZBg/view?usp=sharing) we used a meta-model of [Petri Nets](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/petrinets.png).
