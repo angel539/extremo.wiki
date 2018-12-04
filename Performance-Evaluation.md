@@ -11,7 +11,7 @@ Experiments were executed in a laptop computer running MacOS Mojave with an Inte
 
 ***
 
-#### _**Data Injection**_ [Go to top](https://github.com/angel539/extremo/wiki/Performance-Evaluation)
+#### _**Data Injection**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
 
 **1. Performing the experiment**
 
@@ -27,7 +27,7 @@ Translating model elements from a particular technological space to the common d
 
 ***
 
-#### _**Predicate-based queries**_
+#### _**Predicate-based queries**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
 
 **1. Performing the experiment**
 
@@ -44,7 +44,7 @@ is typically independent of the model size), it results in a linear time complex
 
 ***
 
-#### _**Custom queries**_
+#### _**Custom queries**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
 
 **1. Performing the experiment**
 
@@ -61,7 +61,7 @@ Custom queries have control over the iteration of the elements, which provides m
 
 ***
 
-#### _**Data Sets, Videos and Screencast**_
+#### _**Data Sets, Videos and Screencast**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
 
 Some **video demos** using the tool and performing the experiments:
 
