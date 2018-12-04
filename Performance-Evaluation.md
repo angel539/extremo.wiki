@@ -27,7 +27,9 @@ In a first experiment we gathered all the model elements creating a repository a
 
 Translating model elements from a particular technological space to the common data model presents cuadratic complexity (_$O(n^2)_). These results show that the tool scales well for medium size models, but requires a time in the order of minutes to inject models with sizes bigger than around 40,000 objects. However, please note that data injection is a one-time operation, required only when a new data model set is to be gathered.
 
-[[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
+<p align="right">
+<a target="_top">[Go to top]</a>
+</p>
 
 ***
 
