@@ -24,6 +24,10 @@ _Data Injection_
 
 ![Experiment 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/Data%20Injection_Set1.png)![Experiment 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/DataInjection%20_Set2.png)
 
+_Predicate based queries_
+
+![Without services](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/WithoutServices.png)![With services](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/WithServices.png)
+
 > **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
 
 **3. Discussion**
