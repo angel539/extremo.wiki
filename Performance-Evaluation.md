@@ -16,6 +16,10 @@ In a first experiment we gathered all the model elements creating a repository a
 
 ![Experiment 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/Data%20Injection_Set1.png)![Experiment 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/DataInjection%20_Set2.png)
 
+**3. Discussion**
+
+Translating model elements from a particular technological space to the common data model presents cuadratic complexity (_$O(n^2)_). These results show that the tool scales well for medium size models, but requires a time in the order of minutes to inject models with sizes bigger than around 40,000 objects. However, please note that data injection is a one-time operation, required only when a new data model set is to be gathered.
+
 ***
 
 #### _**Predicate-based queries**_
@@ -27,6 +31,11 @@ Then, we executed a predicate-based search to force the query to traverse the wh
 **2. Results**
 
 ![Without services](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/WithoutServices.png)![With services](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/WithServices.png)
+
+**3. Discussion**
+
+As the query involves a traversal of the repository evaluating a predicate (whose execution time
+is typically independent of the model size), it results in a linear time complexity (_O(n)_). 
 
 ***
 
@@ -43,44 +52,29 @@ https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/
 
 **3. Discussion**
 
-_O(n^2)_
+Custom queries have control over the iteration of the elements, which provides more flexibility. As an example, we show the results obtained for the custom query _Isolated Nodes_ over the two test sets. This query obtaines the set of nodes that do not reference and are not referenced from any other nodes. In set 1 all nodes are isolated, while set 2 contains Petri nets, with two kinds of arcs, and hence the query can detect non-isolated nodes earlier, resulting in faster query times.
 
 ***
 
-#### _**Custom queries**_
+#### _**Data Sets, Videos and Screencast**_
 
-**1. Performing the experiment**
+Some **video demos** using the tool and performing the experiments:
 
-> **Video [Demo 1](https://youtu.be/bg-EhvNYQW8) and [2](https://youtu.be/NR8jFdG_ebU)** showing some moments during the execution of the experiment using the tool.
+| Videos        |
+| ------------- |
+[Demo 1](https://youtu.be/B8dwMoS2na0) / [Demo 2](https://youtu.be/bg-EhvNYQW8) / [Demo 3](https://youtu.be/NR8jFdG_ebU)
 
-> **Some screencasts** taken during the execution of the experiment:
+Some **screencast** using the tool and performing the experiments:
 
 | Screencasts   |
 | ------------- |
-[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/6.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/7.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png) / [Image 5](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/9.png) / [Image 6](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/10.png)
+[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/5.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/8.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/10.png)
 
-**2. Results**
+Data set with the **results obtained**:
 
-_Isolated Nodes_
-
-> **File with raw results:** [Custom Queries Set 1](https://docs.google.com/spreadsheets/d/e/2PACX-1vS0VnwANkyQrgC1h4SKkIMjtgb6rqzsboIm8xyKPqfNvWFooWtbQiM0-lClirescKZM-VueWB01lC7h/pubhtml) / [Custom Queries Set 2](https://docs.google.com/spreadsheets/d/e/2PACX-1vSmkY8Qldnamlb1p_0vccrFJquNFOOiMK9FmgfQyHYyYxBM84-eENWcruV0FYv18JnBtodGI586Mt_E/pubhtml) 
-
-**3. Discussion**
-
-***
-
-
-> **File with raw results:** [Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / [Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml)
-
-> **[Video Demo](https://youtu.be/B8dwMoS2na0)** showing a moment during the execution of the experiment using the tool.
-
-> **Some screencasts** taken during the execution of the experiment:
-
-| Screencasts   |
-| ------------- |
-[Image 1](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/1.png) / [Image 2](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/2.png) / [Image 3](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/3.png) / [Image 4](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/4.png)
-
-
-
+[Data Injection](https://docs.google.com/spreadsheets/d/e/2PACX-1vQtA4maqlTdsKk_qJ0FcUDtrYHeu2UetqGjX_8kXyyEb6LEz-GnJ9Jp1lq_9iXs8lCqEULoajFS9D-f/pubhtml) / 
+[Predicate-Based Queries](https://docs.google.com/spreadsheets/d/e/2PACX-1vQjsxK_kDRoWiW3TOgDe4uDDdudUuZyXqopnLcVzJNXCMOyBvZoOJ4qyL9GrUhwiq7pB7ZlZQrLmDvi/pubhtml) / 
+[Custom Queries Set 1](https://docs.google.com/spreadsheets/d/e/2PACX-1vS0VnwANkyQrgC1h4SKkIMjtgb6rqzsboIm8xyKPqfNvWFooWtbQiM0-lClirescKZM-VueWB01lC7h/pubhtml) / 
+[Custom Queries Set 2](https://docs.google.com/spreadsheets/d/e/2PACX-1vSmkY8Qldnamlb1p_0vccrFJquNFOOiMK9FmgfQyHYyYxBM84-eENWcruV0FYv18JnBtodGI586Mt_E/pubhtml) 
 
 Red values has been discarded from the analysis for being considered peaks during the execution of the evaluation.
