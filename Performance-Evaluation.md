@@ -31,7 +31,7 @@ Translating model elements from a particular technological space to the common d
 
 ***
 
-#### _**Predicate-based queries**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
+#### _**Predicate-based queries**_
 
 **1. Performing the experiment**
 
@@ -50,7 +50,7 @@ is typically independent of the model size), it results in a linear time complex
 
 ***
 
-#### _**Custom queries**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
+#### _**Custom queries**_
 
 **1. Performing the experiment**
 
@@ -69,7 +69,7 @@ Custom queries have control over the iteration of the elements, which provides m
 
 ***
 
-#### _**Data Sets, Videos and Screencast**_ [[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
+#### _**Data Sets, Videos and Screencast**_
 
 Some **video demos** using the tool and performing the experiments:
 
