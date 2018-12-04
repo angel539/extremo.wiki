@@ -5,9 +5,7 @@ In this section we report on a set of experiments that illustrate the efficiency
 
 We generated 2 sets of models using a [random instantiator](https://github.com/atlanmod/mondo-atlzoo-benchmark/tree/master/fr.inria.atlanmod.instantiator) from the AtlanMod team with sizes ranging from 10 to 50.000 objects respectively. We generated 5 models for each size and executed the experiments 3 times. For the [first set](https://drive.google.com/file/d/1KKxrjt_zVijSl11HPoywj7bmgu-o9uOe/view?usp=sharing) we used a meta-model describing [people](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/people.png), while for the [second](https://drive.google.com/file/d/1IQHMD_zJwqmoSY5I_FjmmOzWlupGzZBg/view?usp=sharing) we used a meta-model of [Petri Nets](https://github.com/angel539/extremo/blob/gh-pages/images/performance-experiment/petrinets.png).
 
-Experiments were executed in a laptop computer running MacOS Mojave with an Intel Core i5 processor (1,3 GHz), 8 GB of DDR3 SDRAM (1600MHz), and a PCIe SSD. The Eclipse version is 4.5.2 (Mars.2) running Java SE Runtime Environment version 1.8 (specifically, build 1.8.0-b16). 
-
-[[Go to top]](https://github.com/angel539/extremo/wiki/Performance-Evaluation#introduction)
+Experiments were executed in a laptop computer running MacOS Mojave with an Intel Core i5 processor (1,3 GHz), 8 GB of DDR3 SDRAM (1600MHz), and a PCIe SSD. The Eclipse version is 4.5.2 (Mars.2) running Java SE Runtime Environment version 1.8 (specifically, build 1.8.0-b16).
 
 ***
 
