@@ -63,6 +63,8 @@ Video Demo showing the execution of the case study:
 
 The meta-model has elements originated from the set of ontologies to define derivatives contracts that can be found in the FIBO derivatives collection (such as _Swap_ or _SwapLeg_), elements gathered from different ecores from the banking domain (such as _Transaction_ or _Account_), elements from standard ecores for processing (_InvokerTask_ and _Task_) and elements from the Blondie ontology (such as _EthereumAccount_) to enable the connection. Finally, it contains a set of enumerations created from a list of instances of semantic nodes without descriptions. Then, roughly 90% of the classes in our solution have been obtained by combining different representations and concepts. In addition, most of the _generalization relations_ could be also reused, as well as some of the _association relations_. The rest were added by hand by editing the meta-model as it is usually required. Then, this suggests that Extremo is useful as a help in the construction of a complex meta-model and reusing information from different heterogeneous information sources.
 
+[Resulting Ecore](https://github.com/angel539/extremo/blob/gh-pages/images/case-studies/swaps.ecore)
+
 _**References:**_
 1. [EDM Council](https://edmcouncil.org/)
 2. [Definition of finantial contracts using blockchain](https://link.springer.com/article/10.1007/s12599-017-0507-z)
