@@ -20,38 +20,35 @@ We aim to produce a meta-model for a DSL supporting models like the one shown he
 swap InsuranceSwap{
 	legs = [
 		leg AustriaLeg{
-			entity = "Vienna Ins. Group",
-			mediator = BankAustria,
-			floatingrate = EURIBOR + 0.04
+			part = "Vienna Ins. Group",
+			transfer(accountId1, 50000, "2018", YEARLY , ...),
 		},
 		leg SpainLeg{
-			entity = "Allianz Seguros",
-			mediator = BancoSantander,
-			fixedrate = 0.06
+			part = "Allianz Seguros",
+			transfer(accountId2, 60000, "2019", ...),
 		}
 	]
-	transfer(50000, "2018", "2020", 3, EUR)
-	service calculateEuribor(): EURIBOR 
 }
 ```
 > We will describe a Plain Vanilla Swap between two companies. Thus, it contains two _legs_ or parts involved in the swapping process that must specify the notional principal amount, the start and the end year, the schedule for the payments and the currency (all of them gathered in the _transfer_ entity. In addition, each leg has to choose a type of rate to operate depending on the conditions of the swapping agreement, and a mediator that can be another company or bank.
 ```
-company "Vienna Ins. Group"{...}
-company "Allianz Seguros"{...}
-bank BankAustria{...}
-bank BancoSantander{...}
-bank EuropeanCentralBank{...}
-account EtherAcnt1{...}
+customer "Vienna Ins. Group"{
+	accounts = [
+		account accountId1{
+			number = "ABCD1234",...
+		},...
+	]}
+customer "Allianz Seguros"{...}
+normal-account EtherAcnt1{
+	address = "XXYYZZ", ...}
 	
-execute InsuranceSwappingExecution{
-	validator = EuropeanCentralBank,
+list-task InsuranceSwappingExecution{
 	tasks = [
-		validate InsuranceSwap,
-		package InsuranceSwap > SwapPackage,
-		verify SwapPackage,
-		submit SwapPackage to EtherAcnt1
+		validate InsuranceSwap, AustriaLeg, ...
+		package InsuranceSwap
+		verify InsuranceSwap
 	]  
-}
+} sender EtherAcnt1
 ```
 > When a swapping is to be executed (_execute_) an external entity validates the process (_validator_). The execution of the swapping process implies a set of _tasks_ that can refer to other entities. Each task has to be performed in order and after that, the contract can be actually submitted to the ledger defined by an account ensuring the transactions.
 
