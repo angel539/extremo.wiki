@@ -9,8 +9,9 @@ This study consists in evaluating the usability, the accuracy in the solutions p
 Then, you will be asked to check first a set of...
 * [Training Materials](https://github.com/angel539/extremo/wiki/Training-Material)
 * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
+* [Case Studies](https://github.com/angel539/extremo/wiki/Case-Studies)
 
-... before performing the experiment:
+... in order to understand what benefits you can get from using an assistant like ours. After that, you will have to perform an experiment. But don't hurry!, the experiment are just a few questionnaires and performing a task:
 * [User Study](https://github.com/angel539/extremo/wiki/Instructions)
 
 ***
