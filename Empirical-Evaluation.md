@@ -6,7 +6,7 @@ Hi!, Hola!, Ciao!, Hallo!,
 
 If you actually want to participate in the study but you have not been invited, please contact with the authors sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques ([here you have a book that will clarify you some ideas](https://www.morganclaypool.com/doi/abs/10.2200/S00441ED1V01Y201208SWE001)).
 
-_We currently have two calls opened to participate in the experiment:_
+_We currently have two open calls to participate in the experiment:_
 
 **1st call**: [EPS, Universidad Autónoma de Madrid, 28029, Cantoblanco (Madrid, Spain)](https://www.google.com.br/maps/place/Escuela+Polit%C3%A9cnica+Superior+UAM/@40.5469243,-3.6937397,17z/data=!3m1!4b1!4m5!3m4!1s0xd665fdd0781d8ab:0x2b41760b493a4cd0!8m2!3d40.5469202!4d-3.691551). **Room**: B-405. **Date**: January-16th-2019.
 
