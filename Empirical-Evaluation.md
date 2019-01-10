@@ -1,25 +1,27 @@
+### Presentation
+
 Hi!, Hola!, Ciao!, Hallo!, 
 
-If you are visiting this page, then you are being asked to take part in a research study conducted by Ángel Mora and colleagues in order to evaluate the usefulness of Extremo by engineers to perform different modelling tasks (construct or modify a model). If not, and you want to take part in the study, please contact with the authors sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques.
+**Let me first present myself**. This page is managed by [Ángel Mora](https://twitter.com/) (from [MISO group](http://miso.es/) at Universidad Autónoma de Madrid). If you are visiting this page, then you are being asked to take part in a research study conducted by myself and colleagues in order to evaluate the **benefits of introducing a modelling assistant during the modelling process perceived by engineers**.
+
+If you actually want to participate in the study but you have not been invited, please contact with the authors sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques ([here you have a book that will clarify you some ideas](https://www.morganclaypool.com/doi/abs/10.2200/S00441ED1V01Y201208SWE001)).
 
 ***
 
-This study consists in assessing the benefits of introducing a modelling assistant during the modelling process. We will measure the usability of the tool, the accuracy of the solutions provided compared to our expected outcomes and the efficacy of our approach for assisting in the development of complete DSL implementations.
+### Research purpose
 
-Then, you will be asked to check first a set of...
-* [Training Materials](https://github.com/angel539/extremo/wiki/Training-Material) that will guide you into the process of getting familiar with the tool.
-* [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos) that will resolve any doubt you have about how to use the assistant.
-* [Case Studies](https://github.com/angel539/extremo/wiki/Case-Studies) that will illustrate to you what kind of problems the assistant can help to resolve.  
+If after reading the previous paragraph you have not run away :), you need to know that this study consists in assessing the benefits of introducing a [**modelling assistant**](https://www.sciencedirect.com/science/article/pii/S1477842417301690) during the modelling process.
 
-After that, you will have to perform an experiment. But don't hurry!, the experiment are just a few questionnaires and performing a task:
-* [User Study](https://github.com/angel539/extremo/wiki/Instructions)
+We will measure:
 
-At the end, we will be able to understand what benefits can get an engineer like you from using an assistant like ours.
+* the usability of the tool, 
+* the accuracy of the solutions provided compared to our expected outcomes and 
+* the efficacy of our approach for assisting in the development of complete DSL implementations.
+
+Then, yes, we are going to perform an experiment, but don't worry we are not going to evaluate you or your results.
 
 ***
 
-Something for you to read in the mean time...
+### What you need to know
 
-If you are interested on this topic and want to read more about it, we are also preparing a Systematic Literature Review. Why? Well, in the MDE field, the literature about empirical studies mostly covers how widely is used a determined notation, but the comparison of studies involve a variety of aspects ranging from the subjects participating in the experiment, the experiences they have with the tool to evaluate, the information provided during the experiment to the purpose of the evaluation itself (together with the expected outcomes). Then, to be able to find two experiments that are comparable is something difficult to achieve. Then, we planned a systematic literature review in order to map the techniques used for modelling assistance during the modelling process.
-
-* [Systematic Mapping Study](https://github.com/angel539/extremo/wiki/Systematic-Literature-Review)
+We will provide you a [small training](https://github.com/angel539/extremo/wiki/Training-Material) talking about the tool and the research purpose and, after that,  [you will have to perform an experiment and fulfil a couple of questionnaires](https://github.com/angel539/extremo/wiki/Instructions). Nothing else. Simple, it's it?
