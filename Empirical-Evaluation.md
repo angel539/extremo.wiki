@@ -25,3 +25,5 @@ Then, yes, we are going to perform an experiment, but don't worry we are not goi
 ### What you need to know
 
 We will provide you a [small training](https://github.com/angel539/extremo/wiki/Training-Material) talking about the tool and the research purpose and, after that,  [you will have to perform an experiment and fulfil a couple of questionnaires](https://github.com/angel539/extremo/wiki/Instructions). Nothing else. Simple, it's it?
+
+***
