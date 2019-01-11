@@ -57,15 +57,13 @@ Next, we will need you to fulfil a 11-item questionnaire about your background a
 </a>
 </p>
 
-<p align="center">
-<span style="color:red">Some red text</span>
-</p>
+- [X] **Deliverable #1**: _Demographic questionnaire fulfilled_
 
 ***
 
 ### 2. Group assignment
 
-After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. We will asign each person to each group randomly. Then, do not think 
+After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. We will asign each person to each group randomly. Then, do not think you have been asigned 
 
 
 
