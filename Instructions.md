@@ -37,7 +37,7 @@ Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 
 ### 1. Demographic Questionnaire
 
-Next, you will need to fulfil a 11-item questionnaire about your background and experience. Remember, be sincere in your answers:
+Next, you will need to fulfil a 11-item questionnaire about your background and experience. Remember to be sincere in your answers. We are not going to penalize you for your lack of experience in a determined area.
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/demographic.pdf">
