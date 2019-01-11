@@ -47,7 +47,7 @@ Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 
 ***
 
-- [x] Finish my changes
+- [ ] Finish my changes
 - [ ] Push my commits to GitHub
 - [ ] Open a pull request
 
