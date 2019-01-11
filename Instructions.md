@@ -20,7 +20,7 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
 
-Then, first you will need you to **sign an informed consent** in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. During the study we will provide you a copy to sign.
+Then, first you will need you to **sign an informed consent** in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. **During the study we will provide you a copy to sign**.
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
@@ -34,6 +34,10 @@ Reference:<br>
 "A practical guide to ethical research involving humans"</a><br>
 Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 </p>
+
+### 1. Demographic Questionnaire
+
+Next, you will need to fulfil a 11-item questionnaire about your background and experience. Remember, be sincere in your answers:
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/demographic.pdf">
