@@ -2,9 +2,25 @@
 <a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Back to presentation of the experiment]</a>
 </p>
 
-## Purpose of the research study
+First, let me thank you for your participation in the study. Keep reading because what you have to do will not take more than one hour.
 
-During the study, you will have to construct a meta-model for a predefined task. We will assign you to one group. The **GROUP C** will have to build the meta-model without using Extremo (just with the Ecore Model Editor) and the **GROUP E** will have to build the meta-model using Extremo. This task **does not involve any grade** for your final scores in any course you are enrolled, but we expect from you to deliver an answer as complete as possible regarding the domain of the meta-model.
+### Purpose of the research study
+
+During the study, you will have to build a meta-model for a language for the modelling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution as much as complete as possible regarding the types of agents, tasks, artefacts, events and control primitives to describe the immigration processes.
+
+Then, what you need to do first is to download Virtual Box, a general-purpose virtual desktop virtualizer.
+
+![download virtual box](https://raw.githubusercontent.com/angel539/extremo/gh-pages/images/user-experiment/download-virtualbox.png)
+
+
+
+
+
+
+
+
+
+We will assign you to one group. The **GROUP C** will have to build the meta-model without using Extremo (just with the Ecore Model Editor) and the **GROUP E** will have to build the meta-model using Extremo. This task **does not involve any grade** for your final scores in any course you are enrolled, but we expect from you to deliver an answer as complete as possible regarding the domain of the meta-model.
 
 If you are in the GROUP C, you will have to fill out a set of questionnaires and send us your answer to the task.
 
