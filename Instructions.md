@@ -6,7 +6,7 @@ First, let me thank you for your participation in the study. Keep reading becaus
 
 ### Purpose of the research study
 
-During the study, you will have to build a meta-model for a language for the modelling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution as much as complete as possible regarding the types of agents, tasks, artefacts, events and control primitives to describe the immigration processes.
+During the study, you will have to build a meta-model for a language for the modelling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution **as much as complete as possible** regarding the types of agents, tasks, artefacts, events and control primitives to describe the immigration processes.
 
 Then, what you need to do first is to download **Virtual Box**, a general-purpose virtual desktop virtualizer.
 
@@ -15,6 +15,23 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/download-virtualbox.png" alt="download virtual box" height="100">
 </a>
 </p>
+
+### Privacy is important and your answers will be kept anonymously
+
+The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
+
+Then, first you will need to sign and informed consent in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. During the study we will provide you a copy to sign.
+
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/informed-consent.png" alt="informed consent" height="100">
+</a>
+</p>
+
+
+
+
+
 
 
 
