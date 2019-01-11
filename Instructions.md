@@ -20,7 +20,7 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
 
-Then, first you will need to sign and informed consent in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. During the study we will provide you a copy to sign.
+Then, first you will need you to **sign an informed consent** in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. During the study we will provide you a copy to sign.
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
@@ -29,8 +29,19 @@ Then, first you will need to sign and informed consent in order to authorize our
 </p>
 
 <p align="right">
-<a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">[Ref: A practical guide to ethical research involving humans. Vinson, Norman G.; Singer, Janice; Shull, Forrest; Singer, Janice; Sjøberg, Dag I. K.]</a>
+Reference:<br>
+<a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">
+"A practical guide to ethical research involving humans"</a><br>
+Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 </p>
+
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/demographic-questionnaire.png" alt="demographic questionnaire" height="100">
+</a>
+</p>
+
+
 
 
 
