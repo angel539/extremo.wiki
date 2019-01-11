@@ -59,6 +59,10 @@ Next, we will need you to fulfil a 11-item questionnaire about your background a
 
 - [X] **Deliverable #1**: _Demographic questionnaire fulfilled_
 
+<p align="right">
+<a href="#" target="_top">[Go to top]</a>
+</p>
+
 ***
 
 ### 2. Group assignment
