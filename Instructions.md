@@ -57,25 +57,13 @@ Next, we will need you to fulfil a 11-item questionnaire about your background a
 </a>
 </p>
 
+***
+
+### 2. Group assignment
+
+After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-We will assign you to one group. The **GROUP C** will have to build the meta-model without using Extremo (just with the Ecore Model Editor) and the **GROUP E** will have to build the meta-model using Extremo. This task **does not involve any grade** for your final scores in any course you are enrolled, but we expect from you to deliver an answer as complete as possible regarding the domain of the meta-model.
 
 If you are in the GROUP C, you will have to fill out a set of questionnaires and send us your answer to the task.
 
