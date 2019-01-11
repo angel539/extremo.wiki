@@ -1,4 +1,6 @@
-If you are visiting this page, then you are being asked to take part in a research study conducted by the Ángel Mora and colleagues in order to evaluate the usefulness of Extremo by engineers to perform different **modelling tasks** (construct or modify a model). If not, and you want to take part in the study, please contact with the authors sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques.
+<p align="right">
+<a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Go to presentation of the experiment]</a>
+</p>
 
 ## Purpose of the research study
 
