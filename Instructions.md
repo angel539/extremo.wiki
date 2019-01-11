@@ -1,5 +1,5 @@
 <p align="right">
-<a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Go to presentation of the experiment]</a>
+<a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Back to presentation of the experiment]</a>
 </p>
 
 ## Purpose of the research study
