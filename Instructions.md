@@ -36,7 +36,7 @@ Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 </p>
 
 <p align="center">
-<a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/demographic.pdf">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/demographic-questionnaire.png" alt="demographic questionnaire" height="100">
 </a>
 </p>
