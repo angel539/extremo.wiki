@@ -16,6 +16,12 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 </a>
 </p>
 
+<p align="right">
+<a href="#" target="_top">[Go to top]</a>
+</p>
+
+***
+
 ### Privacy is important and your answers will be kept anonymously
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
@@ -28,12 +34,18 @@ Then, first you will need you to **sign an informed consent** in order to author
 </a>
 </p>
 
-<p align="right">
+<p align="left">
 Reference:<br>
 <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">
 "A practical guide to ethical research involving humans"</a><br>
 Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 </p>
+
+<p align="right">
+<a href="#" target="_top">[Go to top]</a>
+</p>
+
+***
 
 ### 1. Demographic Questionnaire
 
