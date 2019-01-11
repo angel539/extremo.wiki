@@ -11,7 +11,7 @@ During the study, you will have to build a meta-model for a language for the mod
 Then, what you need to do first is to download Virtual Box, a general-purpose virtual desktop virtualizer.
 
 <p align="center">
-<a href="https://www.virtualbox.org/wiki/Downloads" target="_blank">
+<a target="_blank" href="https://www.virtualbox.org/wiki/Downloads">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/download-virtualbox.png" alt="download virtual box" height="100">
 </a>
 </p>
