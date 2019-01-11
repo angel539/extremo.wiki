@@ -8,7 +8,7 @@ First, let me thank you for your participation in the study. Keep reading becaus
 
 During the study, you will have to build a meta-model for a language for the modelling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution as much as complete as possible regarding the types of agents, tasks, artefacts, events and control primitives to describe the immigration processes.
 
-Then, what you need to do first is to download Virtual Box, a general-purpose virtual desktop virtualizer.
+Then, what you need to do first is to download **Virtual Box**, a general-purpose virtual desktop virtualizer.
 
 <p align="center">
 <a target="_blank" href="https://www.virtualbox.org/wiki/Downloads">
