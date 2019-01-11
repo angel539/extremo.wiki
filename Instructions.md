@@ -47,10 +47,6 @@ Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 
 ***
 
-- [ ] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
-
 ### 1. Demographic Questionnaire
 
 Next, we will need you to fulfil a 11-item questionnaire about your background and experience. Remember to be sincere in your answers. We are not going to penalize you for your lack of experience in a determined area or if your English skills are on a determined level.
