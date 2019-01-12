@@ -75,35 +75,18 @@ After having completed the demographic questionnaire, we will assign you to one 
 
 ***
 
-
-
-If you are in the GROUP C, you will have to fill out a set of questionnaires and send us your answer to the task.
-
-If you are in the GROUP E, you will receive a set of materials in order to try the tool and evaluate its usefulness. As the GROUP C, you will have to send us your answer to the task.
-
-At the end of the experiment, we will compare the accuracy of the resulting models and the effectiveness of the modelling task with respect to not using the assistance.
-
-## Time required and anonymity
-
-The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study. All the data will be guarded for a research purpose and anonymity is guaranteed.
-
-## Task to perform
-
-Next, you will be assign you to one group, called GROUP C and GROUP E. If you don't have a clear idea of in which group you are please ask the research stuff.
-
-***
-
-### GROUP C
+### Group C
 Follow the next steps to perform the experiment (**they have to be executed in order**):
-1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
-2. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskC.pdf)] using the following virtual machine [Virtual Machine].
 4. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/control.pdf)]
 5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task in Ecore format and PNG format** to Angel.MoraS@uam.es
 
+- [X] **Deliverable #2**: _Solution to the task_
+- [X] **Deliverable #3**: _Opinion Questionnaire_
+
 ***
 
-### GROUP E
+### Group E
 Follow the next steps to perform the experiment (**they have to be executed in order**):
 1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
 2. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
@@ -111,5 +94,9 @@ Follow the next steps to perform the experiment (**they have to be executed in o
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
 4. Fill out the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
 5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task in Ecore format and PNG format** to Angel.MoraS@uam.es
+
+- [X] **Deliverable #2**: _Solution to the task_
+- [X] **Deliverable #3**: _General Questionnaire_
+- [X] **Deliverable #4**: _Specific Questionnaire_
 
 ***
