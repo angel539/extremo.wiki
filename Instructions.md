@@ -75,7 +75,10 @@ After having completed the demographic questionnaire, we will assign you to one 
 
 ***
 
-### Group C
+## Group C
+
+***
+
 Follow the next steps to perform the experiment (**they have to be executed in order**):
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskC.pdf)] using the following virtual machine [Virtual Machine].
 4. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/control.pdf)]
@@ -86,7 +89,10 @@ Follow the next steps to perform the experiment (**they have to be executed in o
 
 ***
 
-### Group E
+## Group E
+
+***
+
 Follow the next steps to perform the experiment (**they have to be executed in order**):
 3. Read the [Training Material](https://github.com/angel539/extremo/wiki/Training-Material) to learn how to use the tool and take a look to the [demo videos](https://github.com/angel539/extremo/wiki/Video-Demos). 
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
