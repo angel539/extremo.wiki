@@ -88,12 +88,9 @@ Follow the next steps to perform the experiment (**they have to be executed in o
 
 ### Group E
 Follow the next steps to perform the experiment (**they have to be executed in order**):
-1. Sign the following informed consent. [[Informed Consent](http://angel539.github.io/extremo/docs/consent.pdf)]
-2. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/demographic.pdf)]
 3. Read the [Training Material](https://github.com/angel539/extremo/wiki/Training-Material) to learn how to use the tool and take a look to the [demo videos](https://github.com/angel539/extremo/wiki/Video-Demos). 
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
 4. Fill out the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
-5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task in Ecore format and PNG format** to Angel.MoraS@uam.es
 
 - [X] **Deliverable #2**: _Solution to the task_
 - [X] **Deliverable #3**: _General Questionnaire_
