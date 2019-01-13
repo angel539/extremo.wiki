@@ -71,10 +71,10 @@ After having completed the demographic questionnaire, we will assign you to one 
 
 <p align="center">
 <a href="#group-c" target="_top">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupc.png" alt="informed consent" height="100">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupc.png" alt="informed consent" height="80">
 </a>
 <a href="#group-e" target="_top">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupe.png" alt="informed consent" height="100">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupe.png" alt="informed consent" height="80">
 </a>
 </p>
 
