@@ -133,7 +133,7 @@ Remember that we are not going to evaluate you or your answers, but we need from
 </a>
 </p>
 
-At the end, we will need you to fulfil a 20-item questionnaire about expressing your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
+At the end, we will need you to fulfil a 24-item questionnaire to express your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/general.pdf">
