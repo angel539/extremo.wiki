@@ -62,7 +62,7 @@ Next, we will need you to fulfil an 11-item questionnaire about your background 
 <p align="left">
 Here you have a reference to read if you want to design your own survey:<br>
 <a href="http://www.ic.unicamp.br/~wainer/cursos/2s2006/epistemico/survey-3.pdf" target="_top">
-"A practical guide to ethical research involving humans"</a><br>
+"Principles of Survey Research. Part 3: Constructing a Survey Instrument"</a><br>
 Kitchenham, B. A.; Pfleeger, S. L.
 </p>
 
@@ -72,7 +72,7 @@ Kitchenham, B. A.; Pfleeger, S. L.
 
 ***
 
-### Group assignment
+### 2. Group assignment
 
 After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. **We will assign each person to each group randomly**:heavy_exclamation_mark:. Then, please jump to the group you have been assigned.
 
