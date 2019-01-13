@@ -1,5 +1,5 @@
 <p align="right">
-<a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Back to presentation of the experiment]</a>
+<a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Back to Presentation of the experiment]</a>
 </p>
 
 First, let me thank you for your participation in the study. Keep reading because what you have to do will not take more than one hour.
