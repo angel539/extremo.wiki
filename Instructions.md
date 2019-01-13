@@ -122,7 +122,7 @@ At the end, we will need you to fulfil a 6-item questionnaire about your general
 Here you have a reference to read if you want to know more about opinion questionnaires:<br>
 <a href="https://link.springer.com/chapter/10.1007/978-1-84800-044-5_3" target="_top">
 "Personal Opinion Surveys"</a><br>
-Kitchenham, B. A.; Shari L. Pfleeger, S. L.
+Kitchenham, B. A.; Pfleeger, S. L.
 </p>
 
 <p align="right">
