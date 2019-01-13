@@ -67,7 +67,7 @@ Next, we will need you to fulfil an 11-item questionnaire about your background 
 
 ### Group assignment
 
-After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. We will assign each person to each group randomly:heavy_exclamation_mark:. Then, please jump to the group you have been assigned.
+After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. **We will assign each person to each group randomly**:heavy_exclamation_mark:. Then, please jump to the group you have been assigned.
 
 <p align="center">
 <a href="#group-c" target="_top">
