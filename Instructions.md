@@ -133,21 +133,23 @@ Remember that we are not going to evaluate you or your answers, but we need from
 </a>
 </p>
 
+At the end, we will need you to fulfil a 20-item questionnaire about expressing your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
 
-
-Follow the next steps to perform the experiment (**they have to be executed in order**):
-3. Read the [Training Material](https://github.com/angel539/extremo/wiki/Training-Material) to learn how to use the tool and take a look to the [demo videos](https://github.com/angel539/extremo/wiki/Video-Demos). 
-3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
-4. Fill out the following questionnaires. [[Questionnaire1](http://angel539.github.io/extremo/docs/general.pdf)]  [[Questionnaire2](http://angel539.github.io/extremo/docs/specific.pdf)]
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/general.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/general-questionnaire.png" alt="general-questionnaire" height="80">
+</a>
+<a target="_blank" href="http://angel539.github.io/extremo/docs/specific.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/specific-questionnaire.png" alt="specific-questionnaire" height="80">
+</a>
+</p>
 
 - [X] **Deliverable #2**: _Solution to the task_
 - [X] **Deliverable #3**: _General Questionnaire_
 - [X] **Deliverable #4**: _Specific Questionnaire_
 
+<p align="right">
+<a href="#" target="_top">[Go to top]</a>
+</p>
+
 ***
-
-
-| Group C       | Group E       |
-| ------------- | ------------- |
-| Demographic Questionnaire  | Demographic Questionnaire  |
-| Content Cell  | Content Cell  |
