@@ -98,6 +98,14 @@ Remember that we are not going to evaluate you or your answers, but we need from
 </a>
 </p>
 
+At the end, we will need you to fulfil a 6-item questionnaire about your general opinion about the task and the resources provided with its description. Here you have a copy of the opinion questionnaire for your records:
+
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/control.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/opinion-questionnaire.png" alt="opinion questionnaire" height="100">
+</a>
+</p>
+
 - [X] **Deliverable #2**: _Solution to the task_
 - [X] **Deliverable #3**: _Opinion Questionnaire_
 
