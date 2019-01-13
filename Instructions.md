@@ -71,10 +71,10 @@ After having completed the demographic questionnaire, we will assign you to one 
 
 <p align="center">
 <a href="#group-c" target="_top">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupc.png" alt="informed consent" height="80">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupc.png" alt="group-c" height="80">
 </a>
 <a href="#group-e" target="_top">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupe.png" alt="informed consent" height="80">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupe.png" alt="group-e" height="80">
 </a>
 </p>
 
@@ -82,13 +82,28 @@ After having completed the demographic questionnaire, we will assign you to one 
 
 ## Group C
 
-Follow the next steps to perform the experiment (**they have to be executed in order**):
-3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskC.pdf)] using the following virtual machine [Virtual Machine].
-4. Fill out the following questionnaire. [[Questionnaire](http://angel539.github.io/extremo/docs/control.pdf)]
-5. Send the signed **informed consent**, the **fulfilled questionnaires** and the **answer to the task in Ecore format and PNG format** to Angel.MoraS@uam.es
+If you have been assigned to the group C, you will have to perform the following task:
+
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/taskC.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/task.png" alt="task" height="100">
+</a>
+</p>
+
+Remember that we are not going to evaluate you or your answers, but we need from you to deliver a solution as much as complete as possible. You can use [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/mars/2) and  the standard Ecore Model Editor. **We have prepared a Virtual machine that contains everything you need to perform the task**:heavy_exclamation_mark::
+
+<p align="center">
+<a target="_blank" href="#">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/virtual-machine-c.png" alt="virtual-machine-c" height="100">
+</a>
+</p>
 
 - [X] **Deliverable #2**: _Solution to the task_
 - [X] **Deliverable #3**: _Opinion Questionnaire_
+
+<p align="right">
+<a href="#" target="_top">[Go to top]</a>
+</p>
 
 ***
 
