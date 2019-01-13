@@ -2,7 +2,7 @@
 <a href="https://github.com/angel539/extremo/wiki/Empirical-Evaluation" target="_top">[Back to Presentation of the experiment]</a>
 </p>
 
-First, let me thank you for your participation in the study. Keep reading because what you have to do will not take more than one hour. At the end of the study you will have to send us back a set of deliverables that are highlighted during the explanation.
+First, let me thank you for your participation in the study. Keep reading because what you have to do will not take more than one hour. At the end of the study you will have to send us back a set of **deliverables** that are highlighted during the explanation.
 
 ### Purpose of the research study
 
