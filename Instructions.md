@@ -6,7 +6,7 @@ First, let me thank you for your participation in the study. Keep reading becaus
 
 ### Purpose of the research study
 
-During the study, you will have to build a meta-model for a language for the modeling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution **as much as complete as possible** regarding the types of agents, tasks, artifacts, events and control primitives to describe the immigration processes.
+During the study, you will have to build a meta-model (in Ecore format) for a language for the modeling of processes to issue visas according to the American regulation. The language will include elements showing the variety of offices, concepts and agents involved in the process. **We are not going to evaluate you or your solution**, and we are not going to give a mark to your solution, but we expect from you to provide a solution **as much as complete as possible** regarding the types of agents, tasks, artifacts, events and control primitives to describe the immigration processes.
 
 Then, what you need to do first is to download **Virtual Box**, a general-purpose virtual desktop virtualizer. We will serve you in next steps a virtual machine to perform the task with the software you need.
 
@@ -26,7 +26,7 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
 
-Then, we will need you to **sign an informed consent** in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. **During the study we will provide you a copy to sign**.
+Then, we will need you to **sign an informed consent** in order to authorize ourselves to manage your answers. Here you have a copy of the informed consent we have designed for your records. **During the study we will provide you a copy to sign**:heavy_exclamation_mark:.
 
 <p align="center">
 <a target="_blank" href="http://angel539.github.io/extremo/docs/consent.pdf">
@@ -67,10 +67,15 @@ Next, we will need you to fulfil an 11-item questionnaire about your background 
 
 ### Group assignment
 
-After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. We will asign each person to each group randomly. Then, please jump to the group you have been assigned.
+After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. We will assign each person to each group randomly. Then, please jump to the group you have been assigned.
 
 <p align="center">
-<a href="#group-c" target="_top">[Jump to C group section]</a> / <a href="#group-e" target="_top">[Jump to E group section]</a>
+<a href="#group-c" target="_top">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupc.png" alt="informed consent" height="100">
+</a>
+<a href="#group-e" target="_top">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/groupe.png" alt="informed consent" height="100">
+</a>
 </p>
 
 ***
