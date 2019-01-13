@@ -59,6 +59,13 @@ Next, we will need you to fulfil an 11-item questionnaire about your background 
 
 - [X] **Deliverable #1**: _Demographic questionnaire fulfilled_
 
+<p align="left">
+Here you have a reference to read if you want to design your own survey:<br>
+<a href="http://www.ic.unicamp.br/~wainer/cursos/2s2006/epistemico/survey-3.pdf" target="_top">
+"A practical guide to ethical research involving humans"</a><br>
+Kitchenham, B. A.; Pfleeger, S. L.
+</p>
+
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
 </p>
