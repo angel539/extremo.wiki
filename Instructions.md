@@ -117,6 +117,24 @@ At the end, we will need you to fulfil a 6-item questionnaire about your general
 
 ## Group E
 
+If you have been assigned to the group E, you will have to perform the following task:
+
+<p align="center">
+<a target="_blank" href="http://angel539.github.io/extremo/docs/taskE.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/task.png" alt="task" height="100">
+</a>
+</p>
+
+Remember that we are not going to evaluate you or your answers, but we need from you to deliver a solution as much as complete as possible. You can use [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/mars/2) and  the standard Ecore Model Editor. In addition, you will use Extremo, an extensible assistant for modeling and meta-modeling. **We have prepared a Virtual machine that contains everything you need to perform the task**:heavy_exclamation_mark::
+
+<p align="center">
+<a target="_blank" href="#">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/virtual-machine-e.png" alt="virtual-machine-e" height="100">
+</a>
+</p>
+
+
+
 Follow the next steps to perform the experiment (**they have to be executed in order**):
 3. Read the [Training Material](https://github.com/angel539/extremo/wiki/Training-Material) to learn how to use the tool and take a look to the [demo videos](https://github.com/angel539/extremo/wiki/Video-Demos). 
 3. Perform the following task [[Task](http://angel539.github.io/extremo/docs/taskE.pdf)] using the following virtual machine [Virtual Machine].
