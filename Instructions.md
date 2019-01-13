@@ -22,7 +22,9 @@ Then, what you need to do first is to download **Virtual Box**, a general-purpos
 
 ***
 
-### Privacy is important and your answers will be kept anonymously
+### 1. Informed Consent
+
+#### **Privacy is important and your answers will be kept anonymously**
 
 The study will require about **1 hour** of your time. You have the **right to withdraw** from the study at any time without penalty. Please, take in consideration that some questions can be personal attending to a demographic study, but don't worry we will ask you only about your background and previous experience.
 
@@ -47,7 +49,7 @@ Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K.
 
 ***
 
-### 1. Demographic Questionnaire
+### 2. Demographic Questionnaire
 
 Next, we will need you to fulfil an 11-item questionnaire about your background and experience. Remember to be sincere in your answers. We are not going to penalize you for your lack of experience in a determined area or if your English skills are on a determined level.
 
@@ -72,7 +74,7 @@ Kitchenham, B. A.; Pfleeger, S. L.
 
 ***
 
-### 2. Group assignment
+### 3. Group assignment
 
 After having completed the demographic questionnaire, we will assign you to one group. The **GROUP C** will have to build the meta-model using the Ecore Model Editor and the **GROUP E** will have to build the meta-model using Extremo and the Ecore Model Editor. **We will assign each person to each group randomly**:heavy_exclamation_mark:. Then, please jump to the group you have been assigned.
 
