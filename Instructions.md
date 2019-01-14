@@ -165,7 +165,7 @@ At the end, we will need you to fulfil a 24-item questionnaire to express your o
 - [X] **Deliverable #4**: _Specific Questionnaire fulfilled_
 
 <p align="left">
-Here you have a reference to read if you want to know more about this questionnaires:<br>
+Here you have a reference to read if you want to know more about these questionnaires:<br>
 <a href="https://hell.meiert.org/core/pdf/sus.pdf" target="_top">
 "SUS - A quick and dirty usability scale"</a><br>
 Brooke, J.
