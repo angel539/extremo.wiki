@@ -59,7 +59,7 @@ Next, we will need you to fulfil an 11-item questionnaire about your background 
 </a>
 </p>
 
-- [X] **Deliverable #1**: _Demographic questionnaire fulfilled_
+:inbox_tray: **Deliverable #1**: _Demographic questionnaire fulfilled_
 
 <p align="left">
 Here you have a reference to read if you want to design your own survey:<br>
@@ -117,8 +117,8 @@ At the end, we will need you to fulfil a 6-item questionnaire about your general
 </a>
 </p>
 
-- [X] **Deliverable #2**: _Solution to the task_
-- [X] **Deliverable #3**: _Opinion Questionnaire fulfilled_
+:inbox_tray: **Deliverable #2**: _Solution to the task_<br>
+:inbox_tray: **Deliverable #3**: _Opinion Questionnaire fulfilled_
 
 <p align="left">
 Here you have a reference to read if you want to know more about opinion questionnaires:<br>
@@ -158,9 +158,9 @@ At the end, we will need you to fulfil a 24-item questionnaire to express your o
 </a>
 </p>
 
-- [X] **Deliverable #2**: _Solution to the task_
-- [X] **Deliverable #3**: _General Questionnaire fulfilled_
-- [X] **Deliverable #4**: _Specific Questionnaire fulfilled_
+:inbox_tray: **Deliverable #2**: _Solution to the task_<br>
+:inbox_tray: **Deliverable #3**: _General Questionnaire fulfilled_<br>
+:inbox_tray: **Deliverable #4**: _Specific Questionnaire fulfilled_
 
 <p align="left">
 Here you have a reference to read if you want to know more about these questionnaires:<br>
