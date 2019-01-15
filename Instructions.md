@@ -102,12 +102,12 @@ If you have been assigned to the group C, you will have to perform the following
 Remember that we are not going to evaluate you or your answers, but we need from you to deliver a solution as much as complete as possible. You can use [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/mars/2) and  the standard Ecore Model Editor. **We have prepared a Virtual machine that contains everything you need to perform the task**:heavy_exclamation_mark::
 
 <p align="center">
-<a target="_blank" href="#">
+<a target="_blank" href="https://drive.google.com/file/d/1p1WittVE3nvyvH6mw3VNmJ6WQxwVHVfT/view?usp=sharing">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/virtual-machine-c.png" alt="virtual-machine-c" height="100">
 </a>
 </p>
 
-:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](google.es)
+:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE)
 
 At the end, we will need you to fulfil a 6-item questionnaire about your general opinion about the task and the resources provided with its description. Here you have a copy of the opinion questionnaire for your records:
 
@@ -145,7 +145,7 @@ If you have been assigned to the group E, you will have to perform the following
 
 Remember that we are not going to evaluate you or your answers, but we need from you to deliver a solution as much as complete as possible. You can use [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/mars/2) and  the standard Ecore Model Editor. In addition, you will use Extremo, an extensible assistant for modeling and meta-modeling. **We have prepared a Virtual machine that contains everything you need to perform the task**:heavy_exclamation_mark::
 
-:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](google.es)
+:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE)
 
 At the end, we will need you to fulfil a 24-item questionnaire to express your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
 
