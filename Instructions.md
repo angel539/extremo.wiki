@@ -107,7 +107,7 @@ Remember that we are not going to evaluate you or your answers, but we need from
 </a>
 </p>
 
-:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE)
+:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE) / [Importing an Appliance in OVF Format](https://www.virtualbox.org/manual/ch01.html#ovf-import-appliance)
 
 At the end, we will need you to fulfil a 6-item questionnaire about your general opinion about the task and the resources provided with its description. Here you have a copy of the opinion questionnaire for your records:
 
@@ -151,7 +151,7 @@ Remember that we are not going to evaluate you or your answers, but we need from
 </a>
 </p>
 
-:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE)
+:wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE) / [Importing an Appliance in OVF Format](https://www.virtualbox.org/manual/ch01.html#ovf-import-appliance)
 
 At the end, we will need you to fulfil a 24-item questionnaire to express your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
 
