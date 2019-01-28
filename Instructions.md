@@ -146,12 +146,14 @@ If you have been assigned to the group E, you will have to perform the following
 Remember that we are not going to evaluate you or your answers, but we need from you to deliver a solution as much as complete as possible. You can use [Eclipse IDE](https://www.eclipse.org/downloads/packages/release/mars/2) and  the standard Ecore Model Editor. In addition, you will use Extremo, an extensible assistant for modeling and meta-modeling. **We have prepared a Virtual machine that contains everything you need to perform the task**:heavy_exclamation_mark::
 
 <p align="center">
-<a target="_blank" href="https://drive.google.com/file/d/1AHuJ4xxqEvUuExBg4Ucnp9xMp96P2sKh/view?usp=sharing">
+<a target="_blank" href="https://drive.google.com/open?id=1ZGXYqqWiJDLJ0sjmtnTqvlqMY1vGxXtb">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/virtual-machine-e.png" alt="virtual-machine-e" height="100">
 </a>
 </p>
 
 :wave: _If you need help on this_: [See how to import a virtual machine using Virtual Box](https://www.youtube.com/watch?v=59jIfWAhLcE) / [Importing an Appliance in OVF Format](https://www.virtualbox.org/manual/ch01.html#ovf-import-appliance)
+
+⬇️ _If you prefer the Eclipse version and the code_: [Code, Eclipse and resources](https://drive.google.com/open?id=1bMR4IcG-gPZxH6aeqaDrpF-E3DmWv-kM)
 
 At the end, we will need you to fulfil a 24-item questionnaire to express your opinion about the usability of the Extremo tool. Here you have a copy of the questionnaires for your records:
 
