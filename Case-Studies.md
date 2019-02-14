@@ -4,6 +4,8 @@ _**Domain:**_ Finaltial domain
 
 _**Description:**_ The scope of the language is the modelling of the process involved in the Interest Rate Swaps, a derivative contract in which one stream of future interest payments is exchanged for another one based on a specified amount.
 
+***
+
 _**List of Resources:**_
 1. Projects involved in the [Object Management Group (OMG) Finance Domain Task Force](https://www.omg.org/fdtf/projects.htm) such as [FIBO](https://spec.edmcouncil.org/fibo/);
 2. [_Blondie_, the Blockchain Ontology with Dynamic Extensibility](https://hedugaro.github.io/Linked-Blockchain-Data/);
@@ -12,7 +14,11 @@ _**List of Resources:**_
 
 [Download resources](https://github.com/angel539/extremo/tree/gh-pages/resources/finantial-domain).
 
+***
+
 [Performance Evaluation of the Resource Collection](https://docs.google.com/spreadsheets/d/1Ow2a2-p3HILjJMuFfI-EedCQ5sTxfENgVdZRRMC7NDM/edit?usp=sharing)
+
+***
 
 _**Goal:**_
 
