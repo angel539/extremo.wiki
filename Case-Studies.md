@@ -12,6 +12,8 @@ _**List of Resources:**_
 
 [Download resources](https://github.com/angel539/extremo/tree/gh-pages/resources/finantial-domain).
 
+[Performance Evaluation of the Resource Collection](https://docs.google.com/spreadsheets/d/1Ow2a2-p3HILjJMuFfI-EedCQ5sTxfENgVdZRRMC7NDM/edit?usp=sharing)
+
 _**Goal:**_
 
 We aim to produce a meta-model for a DSL supporting models like the one shown here:
