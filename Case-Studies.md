@@ -1,6 +1,6 @@
 ### Interest Rate Swaps
 
-_**Domain:**_ Finaltial domain
+_**Domain:**_ Finalcial domain
 
 _**Description:**_ The scope of the language is the modelling of the process involved in the Interest Rate Swaps, a derivative contract in which one stream of future interest payments is exchanged for another one based on a specified amount.
 
