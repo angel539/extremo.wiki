@@ -1,6 +1,6 @@
 Next, we expose the results obtained for the experiments run in Madrid and Austria.
 
-**1. Is our sample large enough to reject the H0?**
+**1. Was 10 subjects enough to reject the H(0, U)?**
 
 ***
 
