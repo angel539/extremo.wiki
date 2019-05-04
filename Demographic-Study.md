@@ -103,3 +103,9 @@ Regarding their experience with EMF, modelling and meta-modelling, all of the qu
 </p>
 
 ***
+
+<p align="left">
+<b>References:</b><br>
+[Ref1] Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K. <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">"A practical guide to ethical research involving humans"</a><br>
+[Ref2] Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K. <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">"A practical guide to ethical research involving humans"</a><br>
+</p>
