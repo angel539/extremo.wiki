@@ -6,12 +6,12 @@ The experience and background were measured through an 11-item questionnaire han
 </a>
 </p>
 
-The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale, from _novice_ to _expert_).
+The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale[Ref3], from _novice_ to _expert_).
 
 Next, we present the demographic study analyzing the participants of the experiment. Thus, we introduce the ethical aspects involved in the experiment in Section [[1](https://github.com/angel539/extremo/wiki/_new#ethical-aspects)], we state the general setup and participants profile in Section [[2](https://github.com/angel539/extremo/wiki/_new#2-general-setup-and-participants-profile)], their education and background in Section [[3](https://github.com/angel539/extremo/wiki/_new#3-education-and-background)] and their experience in Section [[4](https://github.com/angel539/extremo/wiki/_new#4-experience)]:
 
 #### 1. Ethical aspects
-Following the guidelines for ethical research involving humans~\cite{Singer1158289,Vinson2008}, we informed the \textit{subjects} about the treatment that their data would receive and asked them to sign an \textit{Informed Consent} presented in Appendix~\ref{appendix:informed-consent}. In addition, they were informed that they had the right to withdraw from the experiment at any moment. From the 23 subjects that gave their consent and completed the demographic questionnaire, 3 of them decided to withdraw before having fulfilled the task. Then, 20 subjects remained. In addition, we committed ourselves to maintain the confidentiality of the data provided by the subjects and that the scientific value and benefits would counterbalance the risks taken.
+Following the guidelines for ethical research involving humans[Ref1, Ref2], we informed the _subjects_ about the treatment that their data would receive and asked them to sign an Informed Consent presented in the following [link](http://angel539.github.io/extremo/docs/consent.pdf). In addition, they were informed that they had the right to withdraw from the experiment at any moment. From the 23 subjects that gave their consent and completed the demographic questionnaire, 3 of them decided to withdraw before having fulfilled the task. Then, 20 subjects remained. In addition, we committed ourselves to maintain the confidentiality of the data provided by the subjects and that the scientific value and benefits would counterbalance the risks taken.
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
@@ -20,17 +20,14 @@ Following the guidelines for ethical research involving humans~\cite{Singer11582
 ***
 
 #### 2. General setup and participants profile
-\begin{figure}[!htb]
-\begin{minipage}[b]{.49\textwidth}
-\graphpdfminipage{general-distribution-subjects}{1}
-\end{minipage}\hfill
-\begin{minipage}[b]{.49\textwidth}
-\graphpdfminipage{general-distribution-age}{1}
-\end{minipage}
-\caption[General Distribution]
-	{General distribution of the subjects per group by gender (left) and age (right).}
-\label{fig:general-distribution}
-\end{figure}
+
+<p align="center">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/demographics/distribution-subjects.png" alt="Distribution subjects" height="400">
+</p>
+
+<p align="center">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/demographics/age.png" alt="Age of participants" height="400">
+</p>
 
 Figure~\ref{fig:general-demographics} shows the general distribution of subjects per group attending to gender and age. Thus, the average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
 
@@ -106,6 +103,7 @@ Regarding their experience with EMF, modelling and meta-modelling, all of the qu
 
 <p align="left">
 <b>References:</b><br>
-[Ref1] Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K. <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">"A practical guide to ethical research involving humans"</a><br>
-[Ref2] Vinson, N. G.; Singer, J.; Shull, F.; Singer, J.; Sjøberg, D. I. K. <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=2ahUKEwjfire1s-bfAhUj8-AKHWKhAuEQFjABegQICRAC&url=https%3A%2F%2Fnparc.nrc-cnrc.gc.ca%2Feng%2Fview%2Faccepted%2F%3Fid%3D2e5a06a4-098e-4481-845c-f4629a075857&usg=AOvVaw1T7XsVVxTaFEzhRTFl_Mm4" target="_top">"A practical guide to ethical research involving humans"</a><br>
+[Ref1] Likert, R. <a href="https://psycnet.apa.org/record/1933-01885-001" target="_top">"A technique for the measurement of attitudes."</a><br>
+[Ref2] Norman G. Vinson, Janice Singer. <a href="https://link.springer.com/chapter/10.1007/978-1-84800-044-5_9" target="_top">"A practical guide to ethical research involving humans"</a><br>
+[Ref3] J. Singer ; N.G. Vinson. <a href="https://ieeexplore.ieee.org/document/1158289/" target="_top">"Ethical issues in empirical studies of software engineering"</a><br>
 </p>
