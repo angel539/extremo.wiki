@@ -6,7 +6,7 @@ The experience and background were measured through an 11-item questionnaire han
 </a>
 </p>
 
-The demographic questionnaire covered a set of basic questions such as: ($i$) the age and gender of the participants (Q1 and Q2), ($ii$) its level of education, current work situation and English skills (questions Q3 to Q6), ($iii$) their experience in years in software development and modelling languages (Q7 and Q8), and ($iv$) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale, from _novice_ to _expert_).
+The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale, from _novice_ to _expert_).
 
 Next, we present the demographic study analyzing the participants of the experiment. Thus, we introduce the ethical aspects involved in the experiment in Section [[1](https://github.com/angel539/extremo/wiki/_new#ethical-aspects)], we state the general setup and participants profile in Section [[2](https://github.com/angel539/extremo/wiki/_new#2-general-setup-and-participants-profile)], their education and background in Section [[3](https://github.com/angel539/extremo/wiki/_new#3-education-and-background)] and their experience in Section [[4](https://github.com/angel539/extremo/wiki/_new#4-experience)]:
 
