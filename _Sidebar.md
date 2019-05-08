@@ -7,6 +7,7 @@
   * [Video Demos](https://github.com/angel539/extremo/wiki/Video-Demos)
   * [Instructions](https://github.com/angel539/extremo/wiki/Instructions)
   * [Demographic Study](https://github.com/angel539/extremo/wiki/Demographic-Study)
+  * [Results Control Group](https://github.com/angel539/extremo/wiki/Control-Group)
   * [Experiment Results](https://github.com/angel539/extremo/wiki/Experiment-Results)
 * [Systematic Literature Review](https://github.com/angel539/extremo/wiki/Systematic-Literature-Review)
 
