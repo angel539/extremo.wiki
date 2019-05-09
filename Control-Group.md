@@ -1,4 +1,4 @@
-Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/control.pdf) handed out in control group (in PDF):
+Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/control.pdf) handed out in the control group (in PDF):
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Control-Group.pdf">
