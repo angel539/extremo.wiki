@@ -11,7 +11,7 @@ Graphically:
 <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/opinion-results.png" alt="opinion results" height="400">
 </p>
 
-In addition, we detail the main functionalities though by the participants of the experiment in the form of a feature model (extracted from the rationales in _**Q4**_, _**Q5**_ and _**Q6**_):
+In addition, we detail the main functionalities thought by the participants of the experiment in the form of a feature model (extracted from the rationales in _**Q4**_, _**Q5**_ and _**Q6**_):
 
 <p align="center">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/feature-model-control-group.png" alt="feature model" height="300">
