@@ -6,12 +6,15 @@ Next, we present the answers provided by the participants of the experiment in t
 </a>
 </p>
 
-Next, we present the main functionalities though by the participants of the experiment in the form of a feature model:
+In addition, we detail the main functionalities though by the participants of the experiment in the form of a feature model (extracted from the rationales in _**Q4**_, _**Q5**_ and _**Q6**_):
 
 <p align="center">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/feature-model-control-group.png" alt="feature model" height="300">
 </p>
 
-The relation between the subjects, their rationales and the features included in the feature model are listed in the following table:
+The relation between the _subjects_, their _rationales_ and the _features_ included in the feature model are listed in the following table:
 
-**todo**
+| Subject      | Question       | Rationale     | Feature      |     
+| :---         | :---           | :---          | :---         |
+| git status   | git status     | git status    | `git status` |
+| git diff     | git diff       | git diff      | `git status` |
