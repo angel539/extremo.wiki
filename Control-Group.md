@@ -1,10 +1,9 @@
-Next, we present the answers provided by the participants of the experiment in the control group (PDF version):
+Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/control.pdf) handed out in control group (in PDF):
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Control-Group.pdf">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-control-group.png" alt="download virtual box" height="100">
 </a>
-</p>
 
 Graphically:
 
