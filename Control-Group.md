@@ -23,6 +23,6 @@ The relation between the _subjects_, their _rationales_ and the _features_ inclu
 | _Sub02_        |  _**Q6**_    | "Class searching and model repositories."    | `Query` |
 | _Sub08_        |  _**Q4**_ & _**Q6**_    | "Despite not looking the resources too much, the bigger the number of resources there is, the harder it is to group the information and join the classes." & "Grouping the information and classes to have an easy guide of what to create."    | `Information integration` |
 | _Sub07_        |  _**Q4**_    | "Yes, to organize the info"    | `Generic` |
-| _Sub04_        |  _**Q6**_    | "If the tool has some kind of basic information or if it gives some suggestion when we have to connect class."    | `User-triggered`<br>`Integration w/modelling tool` |
+| _Sub04_        |  _**Q6**_    | "If the tool has some kind of basic information or if it gives some suggestion when we have to connect class."    | `User-triggered`<br><br>`Integration w/modelling tool` |
 
 **Please note that the rationales have been copied literally from the answers provided by the subjects.
