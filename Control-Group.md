@@ -6,6 +6,12 @@ Next, we present the answers provided by the participants of the experiment in t
 </a>
 </p>
 
+Graphically:
+
+<p align="center">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/opinion-results.png" alt="opinion results" height="400">
+</p>
+
 In addition, we detail the main functionalities though by the participants of the experiment in the form of a feature model (extracted from the rationales in _**Q4**_, _**Q5**_ and _**Q6**_):
 
 <p align="center">
