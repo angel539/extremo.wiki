@@ -19,7 +19,7 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 #### 2. General setup and participants profile
 
 <p align="center">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age.png" alt="opinion results" height="300">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age.png" alt="demographics age" height="300">
 </p>
 
 The average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
