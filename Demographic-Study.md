@@ -30,7 +30,7 @@ The average age of the participants was 29.83 years, 28.9 in case of the _contro
 
 In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the _Demographic Questionnaire_ asking for subjects' gender in a open way with 4 options: Female, Male, Not listed (open answer), and Prefer not to answer. Thus, the results obtained for that question reflecs that 90% of the participants were identified as _Males_. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation.
 
-If you want to improve the women representation in science and technology there are projects commited to that purpose such as: [[Quiero Ser Ingeniera, UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
+If you want to improve the women representation in science and technology there are projects commited to that purpose such as: [[Quiero Ser Ingeniera (I want to be an engineer), UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
@@ -39,26 +39,16 @@ If you want to improve the women representation in science and technology there 
 ***
 
 #### 3. Education and background
-Figure~\ref{fig:general-demographics} shows the distribution of subjects by level of education (from \textit{Master's Student} to \textit{PhD}), their English level (from \textit{B1} to \textit{C2}) and their current work situation (depending on whether they were working in \textit{Academia}, \textit{Industry}, \textit{Research} or they were \textit{Students}).
 
-Most of the participants ($75\%$) were \textit{Master's Students}, and 16 out of 20 claimed that their English Level was at least \textit{B2} according to the Common European Framework of Reference for Languages\footnote{https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions}. $45\%$ were working in \textit{Academia}, while $30\%$ were working in \textit{Industry} and others ($15\%$) were just students.
+<p align="center">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-education.png" alt="demographics age" height="300">
+</p>
 
-\begin{figure}[!htb]
-\begin{minipage}[b]{.33\textwidth}
-\graphpdfminipage{general-demographics-education-distribution}{1}
-\end{minipage}\hfill
-\begin{minipage}[b]{.33\textwidth}
-\graphpdfminipage{general-demographics-english-distribution}{1}
-\end{minipage}
-\begin{minipage}[b]{.33\textwidth}
-\graphpdfminipage{general-demographics-work-distribution}{1}
-\end{minipage}
-\caption[Demographics general distribution]
-	{General demographics for the experiments. From left to right: Level of Education of the \textit{subjects}, English Level and current Work Situation. All of them measured in a single-choice question.}
-\label{fig:general-demographics}
-\end{figure}
+The figure shows the distribution of subjects by level of education (from _Master's Student_ to _PhD_), their English level (from _B1_ to _C2_) and their current work situation (depending on whether they were working in _Academia_, _Industry_, _Research_ or they were _Students_).
 
-In detail, in the \textit{control group} the distribution between Master's students and PhD students were more balanced than in the \textit{experimental group}, since $60\%$ of the participants came from the Master's Degrees presented in Section~\ref{sec:context} and $30\%$ of them were PhD students. In contrast, in the \textit{experimental group}, the level of English was superior to the one stated in the \textit{control group}, up until $80\%$ of them had a level of C1 or C2. $60\%$ of the participants in the \textit{experimental group} were working in \textit{Industry}, while in the \textit{control group}, most of them were working in \textit{Academia} or related fields. All of them, [causes-effects attributable to the cultural differences between Austria and Spain](https://www.hofstede-insights.com/country-comparison/austria,spain/).
+Most of the participants 75% were _Master's Students_, and 16 out of 20 claimed that their English Level was at least _B2_ according to the [Common European Framework of Reference for Languages](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions). 45% were working in _Academia_, while 30% were working in _Industry_ and others 15% were just students.
+
+In detail, in the _control group_ the distribution between Master's students and PhD students were more balanced than in the _experimental group_, since 60% of the participants came from the Master's Degrees presented in Section~\ref{sec:context} and $30\%$ of them were PhD students. In contrast, in the \textit{experimental group}, the level of English was superior to the one stated in the \textit{control group}, up until $80\%$ of them had a level of C1 or C2. $60\%$ of the participants in the \textit{experimental group} were working in \textit{Industry}, while in the \textit{control group}, most of them were working in \textit{Academia} or related fields. All of them, [causes-effects attributable to the cultural differences between Austria and Spain](https://www.hofstede-insights.com/country-comparison/austria,spain/).
 
 
 
