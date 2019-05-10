@@ -1,4 +1,4 @@
-Next, we present the answers provided by the participants of the experiment in the [demographic study](http://angel539.github.io/extremo/docs/demographic.pdf) handed out at the beginning of the experiment in both groups (in PDF):
+Next, we present the answers provided by the participants in the [demographic study](http://angel539.github.io/extremo/docs/demographic.pdf) handed out at the beginning of the experiment in both groups (in PDF):
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Demographic-Study.pdf">
@@ -18,7 +18,11 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 
 #### 2. General setup and participants profile
 
-Figure~\ref{fig:general-demographics} shows the general distribution of subjects per group attending to gender and age. Thus, the average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
+<p align="center">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age.png" alt="opinion results" height="300">
+</p>
+
+The average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
 
 In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the \textit{Demographic Questionnaire} asking for subjects' gender in a open way with 4 options: \textit{Female}, \textit{Male}, \textit{Not listed} (open answer), and \textit{Prefer not to answer}. Thus, the results obtained for that question where $90\%$ of the participants were identified as \textit{Male}s. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation. \textbf{reinforce with some references...}
 
