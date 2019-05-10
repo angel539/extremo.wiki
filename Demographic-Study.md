@@ -5,7 +5,7 @@ Next, we present the answers provided by the participants of the experiment in t
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-demographic-study.png" alt="download virtual box" height="100">
 </a>
 
-The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale[Ref3], from _novice_ to _expert_).
+The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item [Likert scale](https://psycnet.apa.org/record/1933-01885-001), from _novice_ to _expert_).
 
 #### 1. Ethical aspects
 Following the guidelines for ethical research involving humans[[Ref1](https://link.springer.com/chapter/10.1007/978-1-84800-044-5_9), [Ref2](https://ieeexplore.ieee.org/document/1158289/)], we informed the _subjects_ about the treatment that their data would receive and asked them to sign an Informed Consent presented in the following [link](http://angel539.github.io/extremo/docs/consent.pdf). In addition, they were informed that they had the right to withdraw from the experiment at any moment. From the 23 subjects that gave their consent and completed the demographic questionnaire, 3 of them decided to withdraw before having fulfilled the task. Then, 20 subjects remained. In addition, we committed ourselves to maintain the confidentiality of the data provided by the subjects and that the scientific value and benefits would counterbalance the risks taken.
@@ -17,14 +17,6 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 ***
 
 #### 2. General setup and participants profile
-
-<p align="center">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/demographics/distribution-subjects.png" alt="Distribution subjects" height="400">
-</p>
-
-<p align="center">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/demographics/age.png" alt="Age of participants" height="400">
-</p>
 
 Figure~\ref{fig:general-demographics} shows the general distribution of subjects per group attending to gender and age. Thus, the average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
 
@@ -56,7 +48,9 @@ Most of the participants ($75\%$) were \textit{Master's Students}, and 16 out of
 \label{fig:general-demographics}
 \end{figure}
 
-In detail, in the \textit{control group} the distribution between Master's students and PhD students were more balanced than in the \textit{experimental group}, since $60\%$ of the participants came from the Master's Degrees presented in Section~\ref{sec:context} and $30\%$ of them were PhD students. In contrast, in the \textit{experimental group}, the level of English was superior to the one stated in the \textit{control group}, up until $80\%$ of them had a level of C1 or C2. $60\%$ of the participants in the \textit{experimental group} were working in \textit{Industry}, while in the \textit{control group}, most of them were working in \textit{Academia} or related fields. All of them, causes-effects attributable to the cultural differences between Austria and Spain.
+In detail, in the \textit{control group} the distribution between Master's students and PhD students were more balanced than in the \textit{experimental group}, since $60\%$ of the participants came from the Master's Degrees presented in Section~\ref{sec:context} and $30\%$ of them were PhD students. In contrast, in the \textit{experimental group}, the level of English was superior to the one stated in the \textit{control group}, up until $80\%$ of them had a level of C1 or C2. $60\%$ of the participants in the \textit{experimental group} were working in \textit{Industry}, while in the \textit{control group}, most of them were working in \textit{Academia} or related fields. All of them, [causes-effects attributable to the cultural differences between Austria and Spain](https://www.hofstede-insights.com/country-comparison/austria,spain/).
+
+
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
