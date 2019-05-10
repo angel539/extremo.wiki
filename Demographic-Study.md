@@ -43,7 +43,7 @@ If you want to improve the women representation in science and technology there 
 The following figures shows the distribution of subjects by level of education (from _Master's Student_ to _PhD_), their English level (from _B1_ to _C2_) and their current work situation (depending on whether they were working in _Academia_, _Industry_, _Research_ or they were _Students_).
 
 <p align="center">
-  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-education-background.png" alt="demographics education background" height="300">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-education-background.png" alt="demographics education background" height="200">
 </p>
 
 Most of the participants 75% were _Master's Students_, and 16 out of 20 claimed that their English Level was at least _B2_ according to the [Common European Framework of Reference for Languages](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions). 45% were working in _Academia_, while 30% were working in _Industry_ and others 15% were just students.
