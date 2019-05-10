@@ -40,15 +40,17 @@ If you want to improve the women representation in science and technology there 
 
 #### 3. Education and background
 
-<p align="center">
-  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-education.png" alt="demographics age" height="300">
-</p>
+The following figures shows the distribution of subjects by level of education (from _Master's Student_ to _PhD_), their English level (from _B1_ to _C2_) and their current work situation (depending on whether they were working in _Academia_, _Industry_, _Research_ or they were _Students_).
 
-The figure shows the distribution of subjects by level of education (from _Master's Student_ to _PhD_), their English level (from _B1_ to _C2_) and their current work situation (depending on whether they were working in _Academia_, _Industry_, _Research_ or they were _Students_).
+<p align="center">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-education-background.png" alt="demographics education background" height="300">
+</p>
 
 Most of the participants 75% were _Master's Students_, and 16 out of 20 claimed that their English Level was at least _B2_ according to the [Common European Framework of Reference for Languages](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions). 45% were working in _Academia_, while 30% were working in _Industry_ and others 15% were just students.
 
-In detail, in the _control group_ the distribution between Master's students and PhD students were more balanced than in the _experimental group_, since 60% of the participants came from the Master's Degrees presented in Section~\ref{sec:context} and $30\%$ of them were PhD students. In contrast, in the \textit{experimental group}, the level of English was superior to the one stated in the \textit{control group}, up until $80\%$ of them had a level of C1 or C2. $60\%$ of the participants in the \textit{experimental group} were working in \textit{Industry}, while in the \textit{control group}, most of them were working in \textit{Academia} or related fields. All of them, [causes-effects attributable to the cultural differences between Austria and Spain](https://www.hofstede-insights.com/country-comparison/austria,spain/).
+In detail, in the _control group_ the distribution between Master's students and PhD students were more balanced than in the _experimental group_, since 60% of the participants came from different Master's Degrees in UAM and UCM and 30% of them were PhD students. In contrast, in the _experimental group_, the level of English was superior to the one stated in the _control group_, up until 80\% of them had a level of C1 or C2. 60\% of the participants in the _experimental group_ were working in _Industry_, while in the _control group_, most of them were working in _Academia_ or related fields. All of them, causes-effects attributable to the cultural differences between Austria and Spain.
+
+Here you have something to read if you want to know more about [what differences present Austria 🇦🇹 and Spain 🇪🇸 as countries.](https://www.hofstede-insights.com/country-comparison/austria,spain/)
 
 
 
