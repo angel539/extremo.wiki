@@ -1,17 +1,14 @@
-The experience and background were measured through an 11-item questionnaire handed out at the beginning of the experiment to both groups that can be found in the following link:
+Next, we present the answers provided by the participants of the experiment in the [demographic study](http://angel539.github.io/extremo/docs/demographic.pdf) handed out at the beginning of the experiment in both groups (in PDF):
 
 <p align="center">
-<a target="_blank" href="http://angel539.github.io/extremo/docs/demographic.pdf">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/demographic-questionnaire.png" alt="demographic questionnaire" height="100">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Demographic-Study.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-demographic-study.png" alt="download virtual box" height="100">
 </a>
-</p>
 
 The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item Likert scale[Ref3], from _novice_ to _expert_).
 
-Next, we present the demographic study analyzing the participants of the experiment. Thus, we introduce the ethical aspects involved in the experiment in Section [[1](https://github.com/angel539/extremo/wiki/_new#ethical-aspects)], we state the general setup and participants profile in Section [[2](https://github.com/angel539/extremo/wiki/_new#2-general-setup-and-participants-profile)], their education and background in Section [[3](https://github.com/angel539/extremo/wiki/_new#3-education-and-background)] and their experience in Section [[4](https://github.com/angel539/extremo/wiki/_new#4-experience)]:
-
 #### 1. Ethical aspects
-Following the guidelines for ethical research involving humans[Ref1, Ref2], we informed the _subjects_ about the treatment that their data would receive and asked them to sign an Informed Consent presented in the following [link](http://angel539.github.io/extremo/docs/consent.pdf). In addition, they were informed that they had the right to withdraw from the experiment at any moment. From the 23 subjects that gave their consent and completed the demographic questionnaire, 3 of them decided to withdraw before having fulfilled the task. Then, 20 subjects remained. In addition, we committed ourselves to maintain the confidentiality of the data provided by the subjects and that the scientific value and benefits would counterbalance the risks taken.
+Following the guidelines for ethical research involving humans[[Ref1](https://link.springer.com/chapter/10.1007/978-1-84800-044-5_9), [Ref2](https://ieeexplore.ieee.org/document/1158289/)], we informed the _subjects_ about the treatment that their data would receive and asked them to sign an Informed Consent presented in the following [link](http://angel539.github.io/extremo/docs/consent.pdf). In addition, they were informed that they had the right to withdraw from the experiment at any moment. From the 23 subjects that gave their consent and completed the demographic questionnaire, 3 of them decided to withdraw before having fulfilled the task. Then, 20 subjects remained. In addition, we committed ourselves to maintain the confidentiality of the data provided by the subjects and that the scientific value and benefits would counterbalance the risks taken.
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
@@ -97,13 +94,4 @@ Regarding their experience with EMF, modelling and meta-modelling, all of the qu
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
-</p>
-
-***
-
-<p align="left">
-<b>References:</b><br>
-[Ref1] Likert, R. <a href="https://psycnet.apa.org/record/1933-01885-001" target="_top">"A technique for the measurement of attitudes."</a><br>
-[Ref2] Norman G. Vinson, Janice Singer. <a href="https://link.springer.com/chapter/10.1007/978-1-84800-044-5_9" target="_top">"A practical guide to ethical research involving humans"</a><br>
-[Ref3] J. Singer ; N.G. Vinson. <a href="https://ieeexplore.ieee.org/document/1158289/" target="_top">"Ethical issues in empirical studies of software engineering"</a><br>
 </p>
