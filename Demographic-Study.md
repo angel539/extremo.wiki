@@ -22,9 +22,15 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age.png" alt="demographics age" height="300">
 </p>
 
-The average age of the participants was $29.83$ years, $28.9$ in case of the \textit{control group} and $30.53$ in case of the \textit{experimental group}. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the \textit{control group} decreased to $25.16$, where the proportion of researchers were superior. In case of the \textit{experimental group}, for those identified as Master's Students, the average age decreased slightly to $29.66$ years old.
+The average age of the participants was 29.83 years, 28.9 in case of the _control group_ and 30.53 in case of the _experimental group_. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the _control group_ decreased to 25.16, where the proportion of researchers were superior. In case of the _experimental group_, for those identified as Master's Students, the average age decreased slightly to 29.66 years old.
 
-In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the \textit{Demographic Questionnaire} asking for subjects' gender in a open way with 4 options: \textit{Female}, \textit{Male}, \textit{Not listed} (open answer), and \textit{Prefer not to answer}. Thus, the results obtained for that question where $90\%$ of the participants were identified as \textit{Male}s. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation. \textbf{reinforce with some references...}
+<p align="center">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-gender.png" alt="demographics age" height="300">
+</p>
+
+In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the _Demographic Questionnaire_ asking for subjects' gender in a open way with 4 options: Female, Male, Not listed (open answer), and Prefer not to answer. Thus, the results obtained for that question reflecs that 90% of the participants were identified as _Males_. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation.
+
+If you want to improve the women representation in science and technology there are project commited to that purpose such as: [[Quiero Ser Ingeniera, Spain](http://blogs.upm.es/quieroseringeniera/)]
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
