@@ -30,7 +30,7 @@ The average age of the participants was 29.83 years, 28.9 in case of the _contro
 
 In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the _Demographic Questionnaire_ asking for subjects' gender in a open way with 4 options: Female, Male, Not listed (open answer), and Prefer not to answer. Thus, the results obtained for that question reflecs that 90% of the participants were identified as _Males_. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation.
 
-If you want to improve the women representation in science and technology there are project commited to that purpose such as: [[Quiero Ser Ingeniera, UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
+If you want to improve the women representation in science and technology there are projects commited to that purpose such as: [[Quiero Ser Ingeniera, UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
