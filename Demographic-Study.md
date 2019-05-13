@@ -25,7 +25,7 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 The average age of the participants was 29.83 years, 28.9 in case of the _control group_ and 30.53 in case of the _experimental group_. Most of the participants were Master's Students, then, from those identified as students, the average age in case of the _control group_ decreased to 25.16, where the proportion of researchers were superior. In case of the _experimental group_, for those identified as Master's Students, the average age decreased slightly to 29.66 years old.
 
 <p align="center">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-gender.png" alt="demographics age" height="300">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-gender.png" alt="demographics age" height="250">
 </p>
 
 In addition, in order to collect the data from an inclusive perspective and avoid the linkage between answers and subjects, we prepared a question in the _Demographic Questionnaire_ asking for subjects' gender in a open way with 4 options: Female, Male, Not listed (open answer), and Prefer not to answer. Thus, the results obtained for that question reflecs that 90% of the participants were identified as _Males_. Situation that in the Software Engineering community is more than common, and reflects the still prevalence of men in the technical careers against the low percentage of women representation.
