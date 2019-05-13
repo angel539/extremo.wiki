@@ -75,7 +75,7 @@ Next, we assess the general experience of subjects. The experience of subjects w
 Thus, the figure shows how most of the subjects in both groups had less than 4 years of experience in software development. Same situation is reflected in the results obtained for their experience with modelling languages where in the _experimental group_ 9 subjects had less than 4 years of experience and only 2 more than 6.
 
 <p align="center">
-  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-specific-technologies.png" alt="demographics specific technologies" height="240">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-specific-technologies.png" alt="demographics specific technologies" height="200">
 </p>
 
 Regarding their experience with EMF, modelling and meta-modelling, all of the questions had to be answered using a 5-item Likert scale from 1 (meaning low, _novice_) to 5 (meaning high, _expert_). Thus, the box plots shown in previous figure exhibits the maximum, minimum, average (marked with an **X**), the median (marked with a black line) and the first and third quartile for each distribution. As it can be seen most of the subjects rated themselved as more experienced in modelling than in meta-modelling. We guess that it might be a mere appreciation of the subjects for their time spent in studing technologies such as UML, more common among the Software Engineering community. In addition, in the _control group_ the subjects rated themselves as more experienced (in average) than in the _experimental group_, where the distribution is more peaked getting some outliers considered as _experts_.
