@@ -62,7 +62,7 @@ Here you have something to read if you want to know more about [what differences
 
 #### 4. Experience
 
-Next, we assess the general experience of subjects. The experience of subjects were measured though 5 questions. In the first two ("State your experience with software development" and "State your experience with modelling languages"), the subjects were allowed to indicate their experience in years with a open-ended question. In the last three, the participants had to state their knowledge using EMF, modelling and meta-modelling using a 5-item Likert scale~\cite{likert}.
+Next, we assess the general experience of subjects. The experience of subjects were measured though 5 questions. In the first two ("State your experience with software development" and "State your experience with modelling languages"), the subjects were allowed to indicate their experience in years with a open-ended question. In the last three, the participants had to state their knowledge using EMF, modelling and meta-modelling using a 5-item [Likert scale](https://psycnet.apa.org/record/1933-01885-001).
 
 \begin{figure}[!htb]
 \begin{minipage}[b]{.49\textwidth}
