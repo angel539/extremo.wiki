@@ -74,15 +74,11 @@ Next, we assess the general experience of subjects. The experience of subjects w
 
 Thus, the figure shows how most of the subjects in both groups had less than 4 years of experience in software development. Same situation is reflected in the results obtained for their experience with modelling languages where in the _experimental group_ 9 subjects had less than 4 years of experience and only 2 more than 6.
 
-\begin{wrapfigure}{r}{0.6\textwidth}
-  \begin{center}
-    \includegraphics[width=0.58\textwidth]{graphs/specific-experience}
-  \end{center}
-  \caption{Specific experience in the technologies used during the experiment: EMF (left), modelling (center) and meta-modelling (right).}
-  \label{fig:specific-experience}
-\end{wrapfigure}
+<p align="center">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-specific-technologies.png" alt="demographics specific technologies" height="240">
+</p>
 
-Regarding their experience with EMF, modelling and meta-modelling, all of the questions had to be answered using a 5-item Likert scale from 1 (meaning low, \textit{novice}) to 5 (meaning high, \textit{expert}). Thus, the box plots shown in Figure~\ref{fig:specific-experience} exhibits the maximum, minimum, average (marked with an \textbf{X}), the median (marked with a black line) and the first and third quartile for each distribution. As it can be seen most of the subjects rated themselved as more experienced in modelling than in meta-modelling. We guess that it might be a mere appreciation of the subjects for their time spent in studing technologies such as UML, more common among the Software Engineering community. In addition, in the \textit{control group} the subjects rated themselves as more experienced (in average) than in the \textit{experimental group}, where the distribution is more peaked getting some outliers considered as \textit{experts}.
+Regarding their experience with EMF, modelling and meta-modelling, all of the questions had to be answered using a 5-item Likert scale from 1 (meaning low, _novice_) to 5 (meaning high, _expert_). Thus, the box plots shown in previous figure exhibits the maximum, minimum, average (marked with an **X**), the median (marked with a black line) and the first and third quartile for each distribution. As it can be seen most of the subjects rated themselved as more experienced in modelling than in meta-modelling. We guess that it might be a mere appreciation of the subjects for their time spent in studing technologies such as UML, more common among the Software Engineering community. In addition, in the _control group_ the subjects rated themselves as more experienced (in average) than in the _experimental group_, where the distribution is more peaked getting some outliers considered as _experts_.
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
