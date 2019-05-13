@@ -63,7 +63,7 @@ Here you have something to read if you want to know more about [what differences
 Next, we assess the general experience of subjects. The experience of subjects were measured though 5 questions. In the first two ("State your experience with software development" and "State your experience with modelling languages"), the subjects were allowed to indicate their experience in years with a open-ended question. In the last three, the participants had to state their knowledge using EMF, modelling and meta-modelling using a 5-item [Likert scale](https://psycnet.apa.org/record/1933-01885-001).
 
 <p align="center">
-  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-specific-experience.png" alt="demographics education experience" height="240">
+  <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-specific-experience.png" alt="demographics education experience" height="200">
 </p>
 
 Thus, Figure~\ref{fig:general-experience} shows the results obtained in the questions Q7 and Q8. As it can be noted, most of the subjects in both groups had less than 4 years of experience in software development. Same situation is reflected in the results obtained for their experience with modelling languages where in the \textit{experimental group} 11 subjects had less than 4 years of experience and only 2 more than 6.
