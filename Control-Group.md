@@ -31,3 +31,11 @@ The relation between the _subjects_, their _rationales_ and the _features_ inclu
 | _Sub04_        |  _**Q6**_    | "If the tool has some kind of basic information or if it gives some suggestion when we have to connect class."    | `User-triggered`<br><br>`Integration w/modelling tool` |
 
 **Please note that the rationales have been copied literally from the answers provided by the subjects.
+
+***
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/control-group.xlsx">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-excel.png" alt="download virtual box" height="80">
+</a>
+</p>
