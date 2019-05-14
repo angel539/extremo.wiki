@@ -12,6 +12,12 @@ Next, we present the answers provided by the participants of the experiment in t
 </a>
 </p>
 
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Cronbach-Alpha.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-cronbach-alpha.png" alt="download virtual box" height="100">
+</a>
+</p>
+
 And the results obtained for the psychometric evaluation of the SUS Score based on two-factors:
 
 <p align="center">
