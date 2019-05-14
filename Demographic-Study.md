@@ -105,8 +105,6 @@ Regarding their experience with EMF, modelling and meta-modelling, all of the qu
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/demographic-study.xlsx">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-demographic-study.png" alt="download virtual box" height="80">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-excel.png" alt="download virtual box" height="80">
 </a>
 </p>
-
-
