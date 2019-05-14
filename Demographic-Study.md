@@ -19,7 +19,7 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 
 #### 2. General setup and participants profile
 
-:wave: _If you need help with the graphs_: [Understanding and interpreting box plots ](https://www.wellbeingatschool.org.nz/information-sheet/understanding-and-interpreting-box-plots)
+:wave: _If you need help to understand the graphs_: [Understanding and interpreting box plots ](https://www.wellbeingatschool.org.nz/information-sheet/understanding-and-interpreting-box-plots)
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age-participants.png">
