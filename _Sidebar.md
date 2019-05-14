@@ -10,6 +10,7 @@
   * [Demographic Study](https://github.com/angel539/extremo/wiki/Demographic-Study)
   * [Control Group](https://github.com/angel539/extremo/wiki/Control-Group)
   * [Experimental Group](https://github.com/angel539/extremo/wiki/Experimental-Group)
+  * [Artifacts Evaluation](https://github.com/angel539/extremo/wiki/Artifacts-Evaluation)
 * [Systematic Literature Review](https://github.com/angel539/extremo/wiki/Systematic-Literature-Review)
 
 We invite you to visit too the project [XML IntellEdit (Intelligent XML Editing)](http://xmlintelledit.big.tuwien.ac.at/).
