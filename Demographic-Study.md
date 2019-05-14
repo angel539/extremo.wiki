@@ -19,6 +19,8 @@ Following the guidelines for ethical research involving humans[[Ref1](https://li
 
 #### 2. General setup and participants profile
 
+The box plots shown in this page exhibit the maximum, minimum, average (marked with an **X**), the median (marked with a **black line**) and the first and third quartile for each distribution.
+
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age-participants.png">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/demographics-age-participants.png" alt="demographics age" height="240">
@@ -45,7 +47,7 @@ In addition, in order to collect the data from an inclusive perspective and avoi
 
 :wave: _If you need help to understand the graphs_: [Understanding and interpreting box plots ](https://www.wellbeingatschool.org.nz/information-sheet/understanding-and-interpreting-box-plots)
 
-👩‍💻 If you want to improve the women representation in science and technology there are projects commited to that purpose such as: [[Quiero Ser Ingeniera (I want to be an engineer), UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
+👩‍💻 If you want to improve the women representation in science and technology there are projects committed to that purpose such as: [[Quiero Ser Ingeniera (I want to be an engineer), UPM, Spain](http://blogs.upm.es/quieroseringeniera/)]
 
 <p align="right">
 <a href="#" target="_top">[Go to top]</a>
