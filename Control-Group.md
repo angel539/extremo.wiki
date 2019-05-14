@@ -36,6 +36,6 @@ The relation between the _subjects_, their _rationales_ and the _features_ inclu
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/control-group.xlsx">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-excel.png" alt="download virtual box" height="80">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-excels.png" alt="download virtual box" height="80">
 </a>
 </p>
