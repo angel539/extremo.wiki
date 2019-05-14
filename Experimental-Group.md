@@ -14,6 +14,14 @@ And the results obtained for the psychometric evaluation of the SUS Score based 
 </a>
 </p>
 
+Comparison SUS Score and Specific Evaluation:
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Comparison-SUS-Specific.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-comparison.png" alt="download virtual box" height="100">
+</a>
+</p>
+
 Promoter Analysis:
 
 <p align="center">
