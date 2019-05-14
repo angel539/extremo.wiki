@@ -7,3 +7,5 @@ Next, we present the evaluation of the artifacts collected in both groups and it
 </p>
 
 [MetaModelComparison](https://github.com/angel539/extremo/tree/master/MetaModelComparison)
+[Artifacts Control Group]
+[Artifacts Experimental Group]
