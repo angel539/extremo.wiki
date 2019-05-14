@@ -4,6 +4,7 @@ Next, we present the answers provided by the participants of the experiment in t
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-SUS.pdf">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-sus.png" alt="download virtual box" height="100">
 </a>
+</p>
 
 And the results obtained for the psychometric evaluation of the SUS Score based on two-factors:
 
@@ -11,3 +12,12 @@ And the results obtained for the psychometric evaluation of the SUS Score based 
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Psychometric-Evaluation.pdf">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-psychometric.png" alt="download virtual box" height="100">
 </a>
+</p>
+
+Promoter Analysis:
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Promoter-Analysis.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-promoter.png" alt="download virtual box" height="100">
+</a>
+</p>
