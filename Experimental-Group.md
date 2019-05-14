@@ -1,9 +1,6 @@
-Next, we expose the results obtained for the experiments run in Madrid and Austria.
+Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/general.pdf) handed out in the experimental group (in PDF):
 
-**7.1. Was 10 subjects enough to reject the H(0, U)?**
-
-***
-
-https://docs.google.com/spreadsheets/d/e/2PACX-1vT8lk3vhnNlYgaxPZac7XrDZZgKclFdltYuCn1uBhWzCnElNMUVEYk1iEk5NJM5p9_Vx7gnWWH7tS6k/pub?output=pdf
-
-
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-SUS.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-sus.png" alt="download virtual box" height="100">
+</a>
