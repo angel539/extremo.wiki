@@ -6,6 +6,12 @@ Next, we present the answers provided by the participants in the [demographic st
 </a>
 </p>
 
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/demographic-study.xlsx">
+Download the data in Excel
+</a>
+</p>
+
 The demographic questionnaire covered a set of basic questions such as: (_i_) the age and gender of the participants (Q1 and Q2), (_ii_) its level of education, current work situation and English skills (questions Q3 to Q6), (_iii_) their experience in years in software development and modelling languages (Q7 and Q8), and (_iv_) their knowledge about EMF and modelling technologies (questions Q9 to Q11, using a 5-item [Likert scale](https://psycnet.apa.org/record/1933-01885-001), from _novice_ to _expert_).
 
 #### 1. Ethical aspects
