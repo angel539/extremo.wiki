@@ -182,3 +182,9 @@ Brooke, J.
 </p>
 
 ***
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/docs/documents.zip">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/download-artifacts.png" alt="download artifacts" height="100">
+</a>
+</p>
