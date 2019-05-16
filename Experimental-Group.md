@@ -1,4 +1,4 @@
-Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/general.pdf) handed out in the experimental group (in PDF):
+Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/general.pdf) handed out in the experimental group for measuring the usability of the tool (in PDF):
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-SUS.pdf">
@@ -7,10 +7,28 @@ Next, we present the answers provided by the participants of the experiment in t
 </p>
 
 <p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/experimental-group-sus.xlsx">
+Download the data in Excel
+</a>
+</p>
+
+***
+
+In addition, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/specifc.pdf) handed out in the experimental group for measuring the utility of the the main features of the tool (in PDF):
+
+<p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Specific-Score.pdf">
 <img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-group-specific.png" alt="download virtual box" height="100">
 </a>
 </p>
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/experimental-group-specific.xlsx">
+Download the data in Excel
+</a>
+</p>
+
+***
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Cronbach-Alpha.pdf">
