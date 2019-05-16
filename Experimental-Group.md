@@ -14,7 +14,7 @@ Download the data in Excel
 
 ***
 
-In addition, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/specific.pdf) handed out in the experimental group for measuring the utility of the the main features of the tool (in PDF):
+In addition, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/specific.pdf) handed out in the experimental group for measuring the utility of the main features of the tool (in PDF):
 
 <p align="center">
 <a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Specific-Score.pdf">
