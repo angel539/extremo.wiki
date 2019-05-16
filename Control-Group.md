@@ -6,7 +6,7 @@ Next, we present the answers provided by the participants of the experiment in t
 </a>
 
 <p align="center">
-<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/demographic-study.xlsx">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/excels/control-group.xlsx">
 Download the data in Excel
 </a>
 </p>
