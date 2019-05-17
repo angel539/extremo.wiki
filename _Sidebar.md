@@ -1,4 +1,5 @@
 * [Home](https://github.com/angel539/extremo/wiki)
+* [Lay Summary](https://github.com/angel539/extremo/wiki/Lay-Summary)
 * [Installation](https://github.com/angel539/extremo/wiki/Installation)
 * [Performance Evaluation](https://github.com/angel539/extremo/wiki/Performance-Evaluation)
 * [Gallery of Case Studies](https://github.com/angel539/extremo/wiki/Case-Studies) 
