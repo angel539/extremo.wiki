@@ -52,6 +52,14 @@ Comparison SUS Score and Specific Evaluation:
 </a>
 </p>
 
+Positives and negatives aspects:
+
+<p align="center">
+<a target="_blank" href="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/Experimental-Group-Positives-and-Negatives.pdf">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/results-experimental-positives-negatives.png" alt="download virtual box" height="100">
+</a>
+</p>
+
 Promoter Analysis:
 
 <p align="center">
