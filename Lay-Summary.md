@@ -6,6 +6,6 @@ Even though formal techniques such as Model-Driven Engineering (MDE) are increas
 
 Engineers, trained to think on the code, are more than used to receive assistant to facilitate code completion or to invoke a method just to read the documentation of a library, but to receive assistance while s/he is creating a meta-model it is something that right now is not the norm in industry. In order to increase the productivity and help the _meta-modelling expert_ during the building of a meta-model we created _Extremo_, an Eclipse plugin for modelling and meta-modelling assistance. _Extremo_ gathers information that it is scattered across heterogenous sources and represents the knowledge contained in those sources in a common data model in order to enable its querying and the reusability of the information chunks in a meta-model under-construction. Hence, _Extremo_ helps not only to create the meta-model from scratch, but also to understand which concepts compose the domain that sometimes can be difficult to be guessed by an outsider.
 
-You can find a full example here applied for the financial domain: https://www.youtube.com/watch?v=Qw_P-Wg3xWQ
+You can find a [full example here](https://www.youtube.com/watch?v=Qw_P-Wg3xWQ) applied for the financial domain.
 
-Extremo is an _Original Software Publication_ (soon to be published in _Science of Computer Programming_) created by myself in collaboration with MISO group.
+Extremo is an _Original Software Publication_ published in [_Science of Computer Programming_](https://doi.org/10.1016/j.scico.2019.05.003) created by myself in collaboration with MISO group.
