@@ -1,3 +1,14 @@
+```R
+sorensen <- read.csv('file.csv', sep=";", header=T)
+row.names(sorensen) <- sorensen$Subject #example
+sorensen <- sorensen[,2:21]
+sorensenMatrix <- data.matrix(sorensen)
+rownames(sorensenMatrix) <- c("list of row names...")
+pdf(file="sorensenIndex.pdf")
+dev.off()
+heatmap(sorensenMatrix,xlab="Subject",ylab="Subject",main="DSC (fMM)")
+```
+
 Next, we present the answers provided by the participants of the experiment in the [questionnaire](http://angel539.github.io/extremo/docs/general.pdf) handed out in the experimental group for measuring the usability of the tool (in PDF):
 
 <p align="center">
