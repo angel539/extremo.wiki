@@ -12,6 +12,7 @@
   * [Control Group](https://github.com/angel539/extremo/wiki/Control-Group)
   * [Experimental Group](https://github.com/angel539/extremo/wiki/Experimental-Group)
   * [Artifacts Evaluation](https://github.com/angel539/extremo/wiki/Artifacts-Evaluation)
+* [Open Practices](https://osf.io/r3cs5/)
 * [How to cite us](https://gist.github.com/angel539/8c7f6e8cf092921f2d2f9fc793f2b7ea)
 
 We invite you to visit too the project [XML IntellEdit (Intelligent XML Editing)](http://xmlintelledit.big.tuwien.ac.at/).
