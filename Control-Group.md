@@ -19,24 +19,25 @@ Graphically:
 <img src="https://github.com/angel539/extremo/blob/gh-pages/user-experiment-results/opinion-results.png" alt="opinion results" height="400">
 </p>
 
-In addition, we detail the main functionalities thought by the participants of the experiment in the form of a feature model (extracted from the rationales in _**Q4**_, _**Q5**_ and _**Q6**_):
+In addition, we detail the main functionalities thought by the participants of the experiment in the form of a mind map (extracted from the rationales in **Q6**_):
 
 <p align="center">
-<img src="https://github.com/angel539/extremo/blob/gh-pages/images/feature-model-control-group.png" alt="feature model" height="300">
+<img src="https://github.com/angel539/extremo/blob/gh-pages/images/user-experiment/mind-map.png" alt="mind map" height="200">
 </p>
 
-The relation between the _subjects_, their _rationales_ and the _features_ included in the feature model are listed in pre-order in the following table:
+The relation between the _subjects_, their _rationales_ and the _concepts_ included in the mind-map are listed in pre-order in the following table:
 
-| Subject      | Question       | Rationale**   | Feature      |     
-| :---         | :---           | :---          | :---         |
-| _Sub01_        | _**Q5**_             | "It would be great an assistant to help with the swap issue."    | `Modelling Assistants` |
-| _Sub03_        | _**Q5**_             | "Not only classes, but also packages. Abstractions about the real world, not about the solution."    | `Knowledge agnostic` |
-| _Sub00_        |              | Feature added by the authors on convenience    | `Purpose` |
-| _Sub00_        |              | Feature added by the authors on convenience    | `Reuse` |
-| _Sub02_        |  _**Q6**_    | "Class searching and model repositories."    | `Query` |
-| _Sub08_        |  _**Q4**_ & _**Q6**_    | "Despite not looking the resources too much, the bigger the number of resources there is, the harder it is to group the information and join the classes." & "Grouping the information and classes to have an easy guide of what to create."    | `Information integration` |
-| _Sub07_        |  _**Q4**_    | "Yes, to organize the info"    | `Generic` |
-| _Sub04_        |  _**Q6**_    | "If the tool has some kind of basic information or if it gives some suggestion when we have to connect class."    | `User-triggered`<br><br>`Integration w/modelling tool` |
+| Subject      | Rationale**   | Concept      |     
+| :---         | :---          | :---         |
+|              |               | `Modelling Assistant` |
+| _Sub07_      |  "Autofill of attributes and integration for editing the classes and attributes." | `Integration for editing` |
+|              |             | `Organization` |
+| _Sub02_        | "Class searching and model repositories."    | `Model repositories` |
+| _Sub08_        | "Grouping the information and classes to have an easy guide of what to create."    | `Class grouping` |
+| _Sub09_        | "Ease to understand the domain."    | `Domain understanding` |
+|              |             | `Searching` |
+| _Sub02_        | "Class searching and model repositories."    | `Classes` |
+| _Sub03_        | "Not only classes, but also packages. Abstractions about the real world, not about the solution."    | `General concepts` |
 
 **Please note that the rationales have been copied literally from the answers provided by the subjects.
 
