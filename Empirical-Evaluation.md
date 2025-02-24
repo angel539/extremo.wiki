@@ -6,12 +6,6 @@ Hi!, Hola!, Ciao!, Hallo!,
 
 If you want to participate in the study but have not been invited, please get in touch with the authors by sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques ([here you have a book that will clarify some ideas](https://www.morganclaypool.com/doi/abs/10.2200/S00441ED1V01Y201208SWE001)).
 
-_We currently have two open calls to participate in the experiment:_
-
-**1st call**: [EPS, Universidad Autónoma de Madrid, 28029, Cantoblanco (Madrid, Spain)](https://www.google.com.br/maps/place/Escuela+Polit%C3%A9cnica+Superior+UAM/@40.5469243,-3.6937397,17z/data=!3m1!4b1!4m5!3m4!1s0xd665fdd0781d8ab:0x2b41760b493a4cd0!8m2!3d40.5469202!4d-3.691551). **Room**: B-405. **Date**: January-16th-2019.
-
-**2nd call**: [Institute of Information Systems Engineering, Favoritenstraße 9-11/194-3, 1040 Vienna (Austria)](https://www.google.com.br/maps/place/Institute+of+Telecommunications,+Favoritenstra%C3%9Fe+9-11,+1040+Wien,+Austria/@48.1951603,16.3678778,17z/data=!3m1!5s0x476d0781f8fac9b3:0x6784a18138bf4380!4m12!1m6!3m5!1s0x476d078202450c53:0x9ec439be471e2dc3!2sInstitute+of+Information+Systems+Engineering!8m2!3d48.1951567!4d16.3700665!3m4!1s0x476d0781f85af9ad:0xccd8056cc3bc3e6e!8m2!3d48.1951567!4d16.3700665). **Room**: TBD. **Date**: January-23rd-2019.
-
 ***
 
 ### Research purpose
