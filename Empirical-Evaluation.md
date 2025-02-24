@@ -2,9 +2,9 @@
 
 Hi!, Hola!, Ciao!, Hallo!, 
 
-**Let me first introduce myself**. This page is managed by [Ángel Mora](https://twitter.com/) (from [MISO group](http://miso.es/) at Universidad Autónoma de Madrid). If you are visiting this page, then you are being asked to take part in a research study conducted by myself and colleagues in order to evaluate the **benefits of introducing a modelling assistant during the modelling process perceived by engineers**.
+**Let me first introduce myself**. This page is managed by [Ángel Mora](https://twitter.com/) (from [MISO group](http://miso.es/) at Universidad Autónoma de Madrid). If you are visiting this page, then you are being asked to take part in a research study conducted by colleagues and me to evaluate the **benefits of introducing a modelling assistant during the modelling process perceived by engineers**.
 
-If you actually want to participate in the study but you have not been invited, please contact with the authors sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques ([here you have a book that will clarify you some ideas](https://www.morganclaypool.com/doi/abs/10.2200/S00441ED1V01Y201208SWE001)).
+If you want to participate in the study but have not been invited, please get in touch with the authors by sending an email to Angel.MoraS@uam.es. To participate in the study, it is supposed you are familiar with the Model Driven Engineering techniques ([here you have a book that will clarify some ideas](https://www.morganclaypool.com/doi/abs/10.2200/S00441ED1V01Y201208SWE001)).
 
 _We currently have two open calls to participate in the experiment:_
 
